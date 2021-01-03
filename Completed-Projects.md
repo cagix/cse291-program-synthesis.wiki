@@ -1,3 +1,85 @@
+## 2020
+
+The following course projects have been completed as a result of this class in Winter 2020
+
+### Stochastic Superplagiarism: Towards Stochastic Non-Linear Syntax-Guided Synthesis
+*Alex Chew, Avinash Kondareddy*
+
+This project introduces an approach to syntax-guided stochastic superoptimization supporting non-linear context-free grammars, and in which the optimization objective is textual similarity. We name this problem superplagiarism. Given a target program, a SyGuS grammar, and a black-box similarity metric, our algorithm synthesizes a rewrite in the grammar which is functionally equivalent to the target program, but is dissimilar
+with respect to the similarity metric. We describe an MCMC sampling method to explore the program space via a novel set of program mutations, and integrate it into a CEGIS procedure to perform synthesis. We implement and evaluate a prototype of our approach, named SuPl, and demonstrate that it is capable of plagiarizing simple bit-vector programs against a popular fingerprinting-based similarity metric.
+
+### Bottom-Up Euphony
+*Sean Kinzer, Byung Hoon Ahn, and Joon Kyung Kim*
+
+One of the central challenges in program synthesis is on accelerating the search over the space of possible programs. Recent work [Lee et al. 2018](https://dl.acm.org/doi/10.1145/3296979.3192410), dubbed Euphony, aims to accelerate the top-down enumerative search by (1) learning a probabilistic higher order grammar and (2) using A* search to efficiently navigate through the space. However, as top-down approach visits numerous unground candidate solutions, search speed of the search depends heavily on the quality of the probabilistic high order grammar learned from the
+domain. On the other hand, every candidate visited by the bottom-up approach are ground, hence provides an opportunity for an even faster search. As such, this work builds on the idea of using the probabilistic high order grammar for enumerative search to develop Bottom-Up Euphony which uses the probabilistic grammar to prune the search space. Results on the subset of string benchmarks show that the proposed approach finds
+the solution in 9.82 seconds.
+
+### Navigator, a Pyret Synthesizer
+*Miranda Go, Edward Chen*
+
+Navigator is a Pyret synthesizer that employs type-driven top-down enumeration to find a program that satisfies a student’s test suite and help students understand the importance of writing fully comprehensive test suites. Navigator includes a simple interaction model to enhance the enumerative search strategy and aid in the student’s learning. A small scale user study was conducted to measure the results of the program
+synthesis tool and gain insights on the educational benefits this tool provides.
+
+### Synthesizing Semi-structured Data Queries
+*Zhao Gang, Shaobo Cui*
+
+We extend a SQL synthesizer, Scythe [Wang et al. 2017](https://dl.acm.org/doi/10.1145/3062341.3062365), to work with semi-structured data and synthesize SQL++ queries that conforms with the example inputs and outputs provided by the user. We then propose a type system for semi-structured data in JSON format and SQL++ queries, as well as several possible optimizations to the synthesis procedure based on the type system. We show how these optimizations could potentially handle the enlarged search space of SQL++ queries better than the approach used for SQL synthesis with some examples.
+
+### DeepCoder+: Contextual Representations for Attribute Prediction
+*Shuyang Li, Bodhisattwa Prasad Majumder*
+
+In this work, we extend DeepCoder [Balog et al. 2017](https://openreview.net/forum?id=ByldLrqlx), exploring contextualized representation learning approaches with the given behavioral constraints. Specifically, we survey the various neural architectures in place of DeepCoder’s original attribute predictive modelign component and analyze their performance in terms of speedup and synthesis problems solved.
+
+### SnipPy: Program Synthesis for Projection Boxes
+*Kasra Ferdowsifard, Allen Ordookhanians*
+
+[Projection Boxes](https://dl.acm.org/doi/10.1145/3313831.3376494) are a novel live programming paradigm giving instant visual feedback on the runtime value of variables in a program. We extended this idea in SnipPy, a program synthesis framework to allow for direct manipulation of the data through the box itself, using techniques from program synthesis to recommend a new program that could satisfy the modified runtime values. This feature not only allows the programmer to alter the program to get new values, but also be able to change the values and get a new program.
+
+### Top-Down Hoogle+
+*Darya Verzhbinsky, Daniel Wang, Maria Paula Parga Nina*
+
+The problem we address is the problem of synthesizing a term of a given type using a set of given components. We test how a top-down solution to type-directed synthesis fares against the currently leading solution for this problem, type-guided abstraction refinement (TYGAR). Our tool is built on top of the same project that introduced TYGAR, H+, only it utilizes top-down synthesis instead. The purpose is to show a comparison of a
+different program synthesis method compares to TYGAR’s approach. Specifically, we seek to compare speed of synthesis and the quality of synthesized programs, using the same benchmarks for H+.
+
+### Co-Synthesis of Untyped Lambda Calculus Expressions
+*David Thien, Nico Lehmann*
+
+Despite many advances in program synthesis for functional languages, the problem of synthesizing expressions in the untyped lambda calculus remains largely unexplored. In this work we study this problem, identifying that its key challenge is coming up with a practical approach for the definition of behavioral constraints. We develop some general principles serving as the basis to specify functions beyond their extensional behavior. This idea is expressive enough to specify in detail the behavior of functions over a given data encoding. We then show how to extend these principles to build co-specifications for data types and functions on them, unlocking the possibility of automatically deriving data encodings as a product of synthesis. Finally, we implemented these ideas in a prototype enumerative synthesizer proving they are useful in practice to specify the behavior of functions for their synthesis.
+
+[github](https://github.com/DavidThien/elsa)
+
+### Grammar Induction using Datalog Synthesis
+*Danlu Chen, Zehao Chen, Ziyang Wang*
+ 
+In this project, we successfully induced context free grammars (CFGs) using datalog synthesis with input- output examples, which is a completely novel task in program synthesis. To achieve this, we explored how to encode CFGs using the datalog language and represented the grammar induction problem in the input-output format following ProSynth, a state-of-the-art datalog synthesizer. We also implemented a new rule generator with premises lters to accelerate the synthesizer. We demonstrated our new system can successfully solve two benchmark grammar induction problems, arithmetic expression and Lambda Calculus, in less than one minute.
+
+### A Datalog Encoding for Synthesis of Polymorphic-Typed Programs
+*Kyle Vigil, Scott Howland*
+
+In this project we develop a method of polymorphic type driven program synthesis using a Datalog encoding. The synthesizer is fed input argument types, a desired output type, and a component list and encodes everything into a Datalog script. The output of running the generated Datalog code is all simple and complex paths through the components that will produce a correctly typed program. The components, input types, and output type can be defined with concrete, polymorphic, or a mix of both elements which encompasses nearly all (minus some polymorphic component edge cases) of the components available to modern programming languages. The output from the Datalog execution can be decoded and all solution programs reconstructed. We implemented this with a synthesizer called Hooglelog using Haskell-like types and component list as well as a Python based encoder and decoder.
+
+### Synthesizing Hints for Introductory Programming Assignments in Pyret
+*Huanian Song, Manik Narang, Priyan Vaithilingam*
+
+Students taking introductory programming courses come from diverse backgrounds. Providing quick and real-time feedback is very important for their learning. Our idea is to use Constraint Based Program Synthesis to generate near real-time hints for introductory programming assignments. We focus our efforts on the Pyret programming language which is built ground up for education - where students are encouraged to write tests first. We built a synthesizer, PyretSketch, that can currently synthesize list-based recursive programs in Pyret from test cases within seconds. We currently generate hints to ensure the students write robust test cases. We also propose methods to generate semantic hints in the future. We evaluate our tool using list programming assignments from the PAPL website.
+
+### Return-Oriented Program Synthesis
+*Evan Johnson, Zijie Zhao*
+
+Control flow hijacking techniques have been one of the most dangerous vulnerabilities in software for several decades. The most common method of control flow hijacking is Return Oriented Programming, a technique by which existing code in an application is used by an attacker to achieve the attacker’s goals. Constructing a ROP exploit is a costly time investment, since each attacker has different goals, and each victim application has different code that can be exploited in order to reach those goals. In order to achieve a general method for automatically synthesizing ROP exploits, we develop a technique for synthesizing ROP exploits based on Counter Example Guided Inductive Synthesis, leveraging efficient synthesis
+techniques used by existing program synthesis tools.
+
+### (Extended) Test-based Solution Filtering for Program Synthesis
+*Ziteng Wang*
+
+We propose a test-based solution filtering framework, Check+, for the Haskell synthesizer Hoogle+. The underlying principles and strategies are discussed, and we further extend Check+ with optimizations to make real-time input-output generation possible, which includes the transition to SmallCheck and the introduction of the uniform differentiating examples.
+
+### DSL induction on human sketches
+*Haoliang Wang, Shraddha Barke*
+
+Many aspects of human reasoning require learning rules from very little data. Humans can do this, often learning systematic rules from very few examples, and combining these rules to form compositional rule-based systems. However, current successful approaches to program induction require a hand-engineered domain specific language (DSL), constraining the space of allowed programs and imparting prior knowledge of the domain. In this work, we choose the domain of human hand-drawn sketches and present a model which learns the DSL by itself in a bootstrapping way from a small set of examples. Our DSL-synthesis approach can substantially shorten the time taken to synthesize complex programs.
+
 ## 2018
 
 The following course projects have been completed as a result of this class in Fall 2018
