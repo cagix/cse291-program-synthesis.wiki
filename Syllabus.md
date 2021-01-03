@@ -7,11 +7,11 @@
 |Thu<br/> 1/7   | Inductive synthesis. Syntax-guided synthesis. Enumerative search: bottom-up vs top-down.<br/>[\[Slides\]](../blob/master/lectures/Lecture02.pdf) | | 
 |Tue<br/> 1/12  | Search space pruning: equivalence reduction, top-down constraint propagation. Condition abduction.<br/>[\[Slides\]](../blob/master/lectures/Lecture03.pdf) | |
 |Wed<br/> 1/13  | [EUSolver](Reading-List#week-2-eusolver) | | 
-|Thu<br/> 1/14  | Search space prioritization. Probabilistic models of code. Learning to synthesize.<br/>[\[Slides\]](../blob/master/lectures/Lecture04.pdf) | |
+|Thu<br/> 1/14  | contd.
 |Fri<br/> 1/16  | | Teams |
-|Tue<br/> 1/19  | *Guest lecture (John Sarracino)*: Synthesis framework demos | |
+|Tue<br/> 1/19  | Search space prioritization. Probabilistic models of code. Learning to synthesize.<br/>[\[Slides\]](../blob/master/lectures/Lecture04.pdf) | |
 |Wed<br/> 1/20  | [Euphony](Reading-List#week-3-euphony) | | 
-|Thu<br/> 1/21  | *Guest lecture (John Sarracino)*: Synthesis framework demos| |
+|Thu<br/> 1/21  | Synthesis framework demos| |
 |Tue<br/> 1/26  | Representation-based search: Version-Space Algebra, Finite Tree Automata, Type-Transition Nets.<br/>[\[Slides\]](../blob/master/lectures/Lecture05.pdf) | |
 |Wed<br/> 1/27  | [BlinkFill](Reading-List#week-4-blinkfill) | | 
 |Thu<br/> 1/28  | Stochastic search, MCMC.<br/>[\[Slides\]](../blob/master/lectures/Lecture06.pdf)  | |
@@ -33,11 +33,17 @@
 |Tue<br/> 3/2   | Overview: custom data structures, data wrangling, databases.  <br/>[\[Slides\]](../blob/master/lectures/Lecture15.pdf) |  |
 |Wed<br/> 3/3   | [Graphics Programs](Reading-List#week-9-graphics-programs) | | 
 |Thu<br/> 3/4   | Synthesis for inductive learning.  <br/>[\[Slides\]](../blob/master/lectures/Lecture16.pdf) | |
+|Tue<br/> 3/9  | TBD | |
+|Wed<br/> 3/10  | TBD | | 
+|Thu<br/> 3/11  | TBD| |
+|Tue<br/> 3/16<br/> 3-6pm |*Project Presentations*.| Presentation |
+|Fri<br/> 3/19 | | Report |
+
+<!--
 |Tue<br/> 3/9  | *Guest lecture (Hila Peleg)*: User interaction in synthesis. | |
 |Wed<br/> 3/10  | [GIM](Reading-List#week-10-gim) | | 
 |Thu<br/> 3/11  | *Guest lecture (Hila Peleg)*: User interaction in synthesis.| |
-|Tue<br/> 3/16<br/> 3-6pm |*Project Presentations*.| Presentation |
-|Fri<br/> 3/19 | | Report |
+-->
 
 
 
