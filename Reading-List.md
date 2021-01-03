@@ -76,15 +76,22 @@ Nadia Polikarpova, Ilya Sergey: [Structuring the Synthesis of Heap-Manipulating 
 - Elaborate on the difference between enumerative and deductive search. Can Synquid's search strategy also be seen as deductive?
 - Sec 5.1 introduces the *invertible rule* optimization. Why is the Frame rule not invertible?
 
-### Week 9: Graphics Programs
+### Week 9: TBD
+
+<!--
+Week 9: Graphics Programs
 Kevin Ellis, Daniel Ritchie, Armando Solar-Lezama, Josh Tenenbaum: 
 [Learning to Infer Graphics Programs from Hand-Drawn Images](http://papers.nips.cc/paper/7845-learning-to-infer-graphics-programs-from-hand-drawn-images.pdf). NeurIPS'18
 
 **Questions:**
 - What does this paper's approach use as behavioral constraints? Structural constraint? Search strategy?
 - Compare their way of guiding search by probabilities with the one used in Euphony.
+-->
 
-### Week 10: GIM
+### Week 10: TBD
+
+<!-- 
+GIM
 Hila Peleg, Sharon Shoham, Eran Yahav:
 [Programming not only by example](https://arxiv.org/pdf/1710.01291.pdf). ICSE'18
 
@@ -92,7 +99,7 @@ Hila Peleg, Sharon Shoham, Eran Yahav:
 - What does GIM use as behavioral constraints? Structural constraint? Search strategy?
 - How can the results in Fig. 3 be used to explain the results in Fig. 4?
 - Give an example of two programs that cannot be separated by examples, where one would be a considerably better synthesis result than the other.
-
+-->
 <!--
 ### Week 3: FlashFill
 Gulwani: [Automating string processing in spreadsheets using input-output examples](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/12/popl11-synthesis.pdf). POPL'11
@@ -282,9 +289,9 @@ Hila Peleg, Shachar Itzhaky, Sharon Shoham: [Abstraction-Based Interaction Model
 
 Sarah E. Chasins, Maria Mueller, Rastislav Bodík: [Rousillon: Scraping Distributed Hierarchical Web Data](https://schasins.com/assets/papers/rousillon.pdf) UIST'18
 
-Molly Q. Feldman, Yiting Wang, William E. Byrd, François Guimbretière, Erik Andersen: [Towards Answering "Am I On the Right Track?" Automatically using Program Synthesis](https://www.cs.cornell.edu/~molly/splashe2019.pdf) SPLASH-E'19
-
 <!--
+
+Molly Q. Feldman, Yiting Wang, William E. Byrd, François Guimbretière, Erik Andersen: [Towards Answering "Am I On the Right Track?" Automatically using Program Synthesis](https://www.cs.cornell.edu/~molly/splashe2019.pdf) SPLASH-E'19
 
 Torlak, Bodik: [Growing Solver-Aided Languages with ROSETTE](https://homes.cs.washington.edu/~emina/pubs/rosette.onward13.pdf). Onward!’13
 
