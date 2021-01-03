@@ -1,8 +1,12 @@
+## 2021
+
+No announcements yet
+
+<!--
 ## 2020
 
 **Jan 16:** Nadia is traveling during Week 3; the classes will be given by John Sarracino. There will be no office hour on Jan 17 or Jan 24. Instead there will be make-up office hours on Jan 27, 28, and 30 at 5pm. 
 
-<!--
 ## 2018
 
 **Sep 21:** Nadia is traveling during Week 0, so there is **no lecture** on Sep 27. The first lecture will be on October 2.
