@@ -3,7 +3,7 @@
 | Day           | Class Topic / Reading Assignment | Project milestone |
 |:-------------:| ----- | :-------:|
 |Tue<br/> 1/5   |**Course Overview:** What is program synthesis? Dimensions in programs synthesis: behavioral constraints, structural constraints, search strategies.<br/>[\[Slides\]](../blob/master/lectures/Lecture01.pdf) [\[Synquid demo\]](http://comcom.csail.mit.edu/demos/#intersection)| |
-| |**Module I: Searching for Simple Programs** | |
+| |**Module I: Synthesizing Simple Programs** | |
 |Thu<br/> 1/7   | Inductive synthesis. Syntax-guided synthesis. Enumerative search: bottom-up vs top-down.<br/>[\[Slides\]](../blob/master/lectures/Lecture02.pdf) | | 
 |Tue<br/> 1/12  | Search space pruning: equivalence reduction, top-down constraint propagation. Condition abduction.<br/>[\[Slides\]](../blob/master/lectures/Lecture03.pdf) | |
 |Wed<br/> 1/13  | [EUSolver](Reading-List#week-2-eusolver) | | 
@@ -19,20 +19,20 @@
 |Tue<br/> 2/2   | Constraint Solving: SAT, SMT.<br/>[\[Slides\]](../blob/master/lectures/Lecture07.pdf) | |
 |Wed<br/> 2/3   | [Brahma](Reading-List#week-5-brahma) | | 
 |Thu<br/> 2/4   | Constraint-based search.<br/>[\[Slides\]](../blob/master/lectures/Lecture08.pdf) | |
-| |**Module II: Searching for Complex Programs** | |
+| |**Module II: Synthesizing Complex Programs** | |
 |Tue<br/> 2/9  | Specifications and guarantees. CEGIS.<br/>[\[Slides\]](../blob/master/lectures/Lecture09.pdf) | |
 |Wed<br/> 2/10  | [Sketch](Reading-List#week-6-sketch) | | 
 |Thu<br/> 2/11  | Bounded constraint-based synthesis. Sketch.<br/>[\[Slides\]](../blob/master/lectures/Lecture10.pdf) | |
-|Tue<br/> 2/16  | Unbounded verification of functional programs. Type Systems. Refinement types. <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | | | |
+|Tue<br/> 2/16  | Functional programs. Type Systems. Type-driven program synthesis. <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | | | |
 |Wed<br/> 2/17  | [Synquid](Reading-List#week-7-synquid) | | 
-|Thu<br/> 2/18  | Type-driven program synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture12.pdf) | |
-|Tue<br/> 2/23  | Unbounded verification of imperative programs. Hoare logic. Constraint-based synthesis with loop invariants.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | |
+|Thu<br/> 2/18  | Type-driven program synthesis (contd).  <br/>[\[Slides\]](../blob/master/lectures/Lecture12.pdf) | |
+|Tue<br/> 2/23  | Imperative programs. Hoare logic. Constraint-based synthesis with loop invariants.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | |
 |Wed<br/> 2/24  | [SuSLik](Reading-List#week-8-suslik) | | 
 |Thu<br/> 2/25  | Separation logic. Deductive synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture14.pdf) | |
-| |**Module III: Applications of Synthesis** | |
-|Tue<br/> 3/2   | Overview: custom data structures, data wrangling, databases.  <br/>[\[Slides\]](../blob/master/lectures/Lecture15.pdf) |  |
-|Wed<br/> 3/3   | [Graphics Programs](Reading-List#week-9-graphics-programs) | | 
-|Thu<br/> 3/4   | Synthesis for inductive learning.  <br/>[\[Slides\]](../blob/master/lectures/Lecture16.pdf) | |
+| |**Module III: Advanced Topics** | |
+|Tue<br/> 3/2   | TBD  |  |
+|Wed<br/> 3/3   | TBD  | | 
+|Thu<br/> 3/4   | TBD  | |
 |Tue<br/> 3/9  | TBD | |
 |Wed<br/> 3/10  | TBD | | 
 |Thu<br/> 3/11  | TBD| |
@@ -40,6 +40,9 @@
 |Fri<br/> 3/19 | | Report |
 
 <!--
+|Tue<br/> 3/2   | Overview: custom data structures, data wrangling, databases.  <br/>[\[Slides\]](../blob/master/lectures/Lecture15.pdf) |  |
+|Wed<br/> 3/3   | [Graphics Programs](Reading-List#week-9-graphics-programs) | | 
+|Thu<br/> 3/4   | Synthesis for inductive learning.  <br/>[\[Slides\]](../blob/master/lectures/Lecture16.pdf) | |
 |Tue<br/> 3/9  | *Guest lecture (Hila Peleg)*: User interaction in synthesis. | |
 |Wed<br/> 3/10  | [GIM](Reading-List#week-10-gim) | | 
 |Thu<br/> 3/11  | *Guest lecture (Hila Peleg)*: User interaction in synthesis.| |
