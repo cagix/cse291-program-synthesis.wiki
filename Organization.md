@@ -19,9 +19,11 @@ Most work in this class consists of reading research papers. We will cover one p
 A review should start with a short, neutral summary of the paper (1-2 paragraphs), followed by a list of paper's main contributions/insights, and a list of its limitations. Finally, answer specific questions posted for this paper on the syllabus page (if any). Our goal is to get you to think deeply and critically about the paper, not to test you. You won’t be graded on the correctness of your reviews; any non-trivial review will get you 5%.
 
 #### Logistics
-The reviews are due every **Wednesday** by the end of the day. Links to papers will be posted in the [[Syllabus]] at least one week before the review due date.
+The reviews are due every **Wednesday** by the end of the day. Reviews are submitted via Google Forms. Links to papers and forms, as well as questions you have to answer in your review will be posted in the [[Reading List]] at least one week before the review due date.
 
+<!--
 The reviews must be submitted through the EasyChair conference management system. You will receive a Program Committee invitation from the system once you sign up for the course. To be able to submit reviews through EasyChair, you have to associate your EasyChair account with the email address used for the Program Committee invitation (@ucsd.edu instead of @eng.ucsd.edu). You will then be able to login as "PC member" instead of "Author" and see your review assignment under "Review -> My Papers". 
+-->
 
 ## Final Project
 
@@ -39,4 +41,4 @@ Overall, projects will be judged in terms of quality of execution, originality a
 
 ## Class Participation
 
-To earn class participation points, you can answer other students' [questions](https://github.com/nadia-polikarpova/cse291-program-synthesis/issues) and actively participate in paper discussions in class.
+To earn class participation points, you should participate in discussion during the lecture or on the canvas discussion board.
