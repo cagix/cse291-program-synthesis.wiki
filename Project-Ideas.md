@@ -3,9 +3,4 @@ Here are some project ideas, roughly in the order of increasing difficulty / sco
 * **CEGIS:** Re-implement a symbolic program synthesizer based on a CEGIS loop. Your synthesizer must accept input in the [Sygus](http://sygus.org/) format.
 * **VSA:** Re-implement a basic version of FlashFill based on VSAs. Your synthesizer must be able to solve benchmarks from the PBE-Strings track of the [Sygus](http://sygus.org/) competition.
 * **And-Or Euphony:** Euphony represents a solution to the synthesis problem as a path in a graph of sentential forms, and uses the A* algorithm to search for the shortest path. An alternative (more compact) representation of a solution is with an [And-Or Tree](https://en.wikipedia.org/wiki/And%E2%80%93or_tree), where and-nodes are sentential forms and or-nodes are non-terminals with context. The goal of this project is to apply the AO* algorithm, an extension of A* to And-Or trees, to this problem and investigate whether it leads to more efficient synthesis.
-* **Beat Hoogle+:** [Hoogle+](http://goto.ucsd.edu/hoogle_plus) is a type-driven synthesis engine for Haskell we developed. Given a Haskell type and a library, it generates a ranked list of programs that have the given type and can use functions from the library. Hoogle+ uses one search algorithm (described in [this paper](https://cseweb.ucsd.edu/~npolikarpova/publications/popl20.pdf)), but we would like to know how other search algorithms would do on the same problem, including:
-    * Type-directed bottom-up search with equivalence reductions
-    * Type-directed top-down search
-    * Encoding into Datalog and using a Datalog engine
-    * Encoding into linear constraints and using a linear solver
-You task would be to implement an alternative engine for Hoogle+ and compare it with our implementation on our benchmarks.
+* **ARC:** Implement a synthesizer that solves (a simple subset of) tasks from the [Abstraction and Reasoning Challenge](https://www.kaggle.com/c/abstraction-and-reasoning-challenge).
