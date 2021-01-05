@@ -10,6 +10,8 @@ Rajeev Alur, Arjun Radhakrishna, Abhishek Udupa: [Scaling Enumerative Program Sy
 - What are the main two pruning/decomposition techniques EUSolver uses to speed up the search? What enables these techniques?
 - What would a naive alternative to decision tree learning be for synthesizing branch conditions? What are the disadvantages of this alternative?
 
+[Submit review here](https://forms.gle/zyneEDBTCe3oDxHK6)
+
 ### Week 3: Euphony
 
 Woosuk Lee, Kihong Heo, Rajeev Alur, Mayur Naik: [Accelerating Search-Based Program Synthesis usingLearned Probabilistic Models](https://www.cis.upenn.edu/~alur/PLDI18.pdf). PLDI'18
