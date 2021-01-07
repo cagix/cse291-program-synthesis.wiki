@@ -1,6 +1,4 @@
-## 2021
-
-No announcements yet
+See [Canvas](https://canvas.ucsd.edu/courses/21797)
 
 <!--
 ## 2020
