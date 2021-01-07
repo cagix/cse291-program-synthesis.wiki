@@ -178,6 +178,8 @@ Udupa, Raghavan, Deshmukh, Mador-Haim, Martin, Alur: [TRANSIT: specifying protoc
 
 Albarghouthi, Gulwani, Kincaid: [Recursive Program Synthesis](http://pages.cs.wisc.edu/~aws/papers/cav13a.pdf). CAV'13
 
+Barke, Peleg, Polikarpova. [Just-in-Time Learning for Bottom-Up Enumerative Synthesis](https://cseweb.ucsd.edu/~npolikarpova/publications/oopsla20-probe.pdf). OOPSLA'20.
+
 Phothilimthana, Thakur, Bodik, Dhurjati: [Scaling Up Superoptimization](https://people.eecs.berkeley.edu/~mangpo/www/papers/lens-asplos16.pdf). ASPLOS’16
 
 Smith, Albarghouthi [Program Synthesis with Equivalence Reduction](http://pages.cs.wisc.edu/~aws/papers/vmcai19.pdf). VMCAI'19
