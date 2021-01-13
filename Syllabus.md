@@ -5,9 +5,9 @@
 |Tue<br/> 1/5   |**Course Overview:** What is program synthesis? Dimensions in programs synthesis: behavioral constraints, structural constraints, search strategies.<br/>[\[Slides\]](../blob/master/lectures/Lecture01.pdf) [\[Synquid demo\]](http://comcom.csail.mit.edu/demos/#intersection)| |
 | |**Module I: Synthesizing Simple Programs** | |
 |Thu<br/> 1/7   | Inductive synthesis. Syntax-guided synthesis. Enumerative search: bottom-up vs top-down.<br/>[\[Slides\]](../blob/master/lectures/Lecture02.pdf) | | 
-|Tue<br/> 1/12  | Search space pruning: equivalence reduction, top-down constraint propagation. Condition abduction.<br/>[\[Slides\]](../blob/master/lectures/Lecture03.pdf) | |
+|Tue<br/> 1/12  | Search space pruning: equivalence reduction. <br/>[\[Slides\]](../blob/master/lectures/Lecture03.pdf) | |
 |Wed<br/> 1/13  | [EUSolver](Reading-List#week-2-eusolver) | | 
-|Thu<br/> 1/14  | contd.
+|Thu<br/> 1/14  | Search space pruning: top-down constraint propagation. Condition abduction. <br/>[\[Slides\]](../blob/master/lectures/Lecture03.pdf)
 |Fri<br/> 1/16  | | Teams |
 |Tue<br/> 1/19  | Search space prioritization. Probabilistic models of code. Learning to synthesize.<br/>[\[Slides\]](../blob/master/lectures/Lecture04.pdf) | |
 |Wed<br/> 1/20  | [Euphony](Reading-List#week-3-euphony) | | 
