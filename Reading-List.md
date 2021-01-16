@@ -25,6 +25,8 @@ Woosuk Lee, Kihong Heo, Rajeev Alur, Mayur Naik: [Accelerating Search-Based Prog
 
 - Consider Theorem 3.7. Give an example of sentential forms `n_i`, `n_j` and set of points `pts` such that `n_i` and `n_j` are equivalent on `pts` but not weakly equivalent.
 
+[Submit review here](https://forms.gle/AuahNHLpwP4wRgGq9)
+
 ### Week 4: BlinkFill
 
 Rishabh Singh: [BlinkFill: Semisupervised Programming By Example for Syntactic String Transformations](http://www.vldb.org/pvldb/vol9/p816-singh.pdf). VLDB'16
