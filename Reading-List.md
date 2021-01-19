@@ -308,3 +308,16 @@ Itzhaky, Singh, Solar-Lezama, Yessenov, Lu, Leiserson, Chowdhury: [Deriving Divi
 Kamil, Cheung, Itzhaky, Solar-Lezama [Verified Lifting of Stencil Computations](https://people.csail.mit.edu/asolar/papers/KamilCIS16.pdf). PLDI'16
 
 -->
+
+## Related courses
+
+- Roopsha Samanta's [course](https://www.cs.purdue.edu/homes/roopsha/cs560rap/s21/index.html) at Purdue on program verification and synthesis
+- Isil Dillig's [course](https://www.cs.utexas.edu/~isil/cs389L/) at the University of Texas at Austin on decision procedures and program verification
+- Armando Solar-Lezamma's [course](https://stellar.mit.edu/S/course/6/sp15/6.885/materials.html) at MIT on program synthesis
+- Emina Torlak's [course](https://courses.cs.washington.edu/courses/cse507/17wi/index.html) at University of Washington on program verification and synthesis
+- Rajeev Alur's [course](https://www.cis.upenn.edu/~alur/cis673.html) at University of Pennsylvania on program verification, analysis and synthesis
+- Aarti Gupta's [course](https://www.cs.princeton.edu/courses/archive/fall16/cos516/index.html) at Princeton University on program verification and synthesis
+
+
+
+
