@@ -19,7 +19,7 @@ Woosuk Lee, Kihong Heo, Rajeev Alur, Mayur Naik: [Accelerating Search-Based Prog
 **Questions:**
 - What does Euphony use as behavioral constraints? Structural constraint? Search strategy? How are they different from EUSolver?
 
-- Consider Fig 2b, where the synthesizer is unrolling the sentential form `Rep(x,"-",S)`. When the search is guided by a PHOG, it considers the weighted productions shown in Fig 2a (top). What would these productions look like if we replaced the PHOG with a PCGF? With 3-grams? Do you think these other probabilistic models would work as well as a PHOG?
+- Consider Fig 2b, where the synthesizer is unrolling the sentential form `Rep(x,"-",S)`. When the search is guided by a PHOG, it considers the weighted productions shown in Fig 2a (top). What would these productions look like if we replaced the PHOG with a PCFG? With 3-grams? Do you think these other probabilistic models would work as well as a PHOG?
 
 - Consider Example 3.2. Explain in English the intuitive meaning of `h(S) = 0.1` and why it is the case.
 
