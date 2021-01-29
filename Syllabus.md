@@ -12,11 +12,11 @@
 |Tue<br/> 1/19  | Search space prioritization. Probabilistic models of code. Weighted enumerative search.<br/>[\[Slides\]](../blob/master/lectures/Lecture04.pdf) | |
 |Wed<br/> 1/20  | [Euphony](Reading-List#week-3-euphony) | | 
 |Thu<br/> 1/21  | Euphony discussion. | |
-|Tue<br/> 1/26  | Representation-based search: Version-Space Algebra, Finite Tree Automata, Type-Transition Nets.<br/>[\[Slides\]](../blob/master/lectures/Lecture05.pdf) | |
+|Tue<br/> 1/26  | Representation-based search: Version-Space Algebra <br/>[\[Slides\]](../blob/master/lectures/Lecture05.pdf) | |
 |Wed<br/> 1/27  | [BlinkFill](Reading-List#week-4-blinkfill) | | 
-|Thu<br/> 1/28  | Stochastic search, MCMC.<br/>[\[Slides\]](../blob/master/lectures/Lecture06.pdf)  | |
+|Thu<br/> 1/28  | Finite Tree Automata, Type-Transition Nets. BlinkFill discussion. <br/>[\[Slides\]](../blob/master/lectures/Lecture05.pdf)  | |
 |Fri<br/> 1/29  | | Proposal |
-|Tue<br/> 2/2   | Constraint Solving: SAT, SMT.<br/>[\[Slides\]](../blob/master/lectures/Lecture07.pdf) | |
+|Tue<br/> 2/2   | Stochastic search, MCMC. Constraint Solving: SAT, SMT. <br/>[\[Slides\]](../blob/master/lectures/Lecture06.pdf) [\[Slides\]](../blob/master/lectures/Lecture07.pdf) | |
 |Wed<br/> 2/3   | [Brahma](Reading-List#week-5-brahma) | | 
 |Thu<br/> 2/4   | Constraint-based search.<br/>[\[Slides\]](../blob/master/lectures/Lecture08.pdf) | |
 | |**Module II: Synthesizing Complex Programs** | |
