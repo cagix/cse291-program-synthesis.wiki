@@ -23,9 +23,9 @@
 |Tue<br/> 2/9  | Specifications and guarantees. CEGIS.<br/>[\[Slides\]](../blob/master/lectures/Lecture09.pdf) | |
 |Wed<br/> 2/10  | [Sketch](Reading-List#week-6-sketch) | | 
 |Thu<br/> 2/11  | Bounded constraint-based synthesis. Sketch.<br/>[\[Slides\]](../blob/master/lectures/Lecture10.pdf) | |
-|Tue<br/> 2/16  | Functional programs. Type Systems. Type-driven program synthesis. <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | | | |
+|Tue<br/> 2/16  | Type Systems. Type-driven program synthesis. <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | | | |
 |Wed<br/> 2/17  | [Synquid](Reading-List#week-7-synquid) | | 
-|Thu<br/> 2/18  | Type-driven program synthesis (contd).  <br/>[\[Slides\]](../blob/master/lectures/Lecture12.pdf) | |
+|Thu<br/> 2/18  | Refinement Types. Type-driven program synthesis (contd).  <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | |
 |Tue<br/> 2/23  | Imperative programs. Hoare logic. Constraint-based synthesis with loop invariants.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | |
 |Wed<br/> 2/24  | [SuSLik](Reading-List#week-8-suslik) | | 
 |Thu<br/> 2/25  | Separation logic. Deductive synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture14.pdf) | |
