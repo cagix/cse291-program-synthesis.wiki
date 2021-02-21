@@ -88,7 +88,14 @@ Nadia Polikarpova, Ilya Sergey: [Structuring the Synthesis of Heap-Manipulating 
 
 [Submit review here](https://forms.gle/BU5PvKuDUhyR1Cwn8)
 
-### Week 9: TBD
+### Week 9: Nope
+
+Qinheping Hu, Jason Breck, John Cyphert, Loris D’Antoni, Thomas Reps; [Proving Unrealizability for Syntax-Guided Synthesis](https://link.springer.com/chapter/10.1007/978-3-030-25540-4_18) CAV'19
+
+**Questions:**
+- What does Nope use as behavioral constraints? Structural constraint? Search strategy?
+- Can you give an example of an unrealizable problem over the theory of bit vectors?
+- Why is unrealizability harder than synthesis?
 
 <!--
 Week 9: Graphics Programs
@@ -269,6 +276,12 @@ Reynolds, Deters, Kuncak, Tinelli, Barrett: [Counterexample-Guided Quantifier In
 
 ### Week 9
 
+Aws Albarghouthi, Loris D’Antoni, Samuel Drews: [Repairing Decision-Making Programs UnderUncertainty](http://pages.cs.wisc.edu/~aws/papers/cav17)
+
+<!--
+
+### Week 9
+
 Loncaric, Torlak, Ernst: [Fast synthesis of fast collections](https://homes.cs.washington.edu/~mernst/pubs/collection-synthesis-pldi2016.pdf). PLDI'16
 
 Loncaric, Ernst, Torlak: [Generalized data structure synthesis](https://homes.cs.washington.edu/~mernst/pubs/generalized-synthesis-icse2018.pdf). ICSE'18
@@ -296,6 +309,7 @@ Ellis, Solar-Lezama, Tenenbaum: [Unsupervised Learning by Program Synthesis](htt
 Barke, Kunkel, Polikarpova, Meinhardt, Bakovic, Bergen: [Constraint-based Learning of Phonological Processes](https://cseweb.ucsd.edu/~npolikarpova/publications/emnlp19.pdf) EMNLP'19
 
 Verma, Murali, Singh, Kohli, Chaudhuri. [Programmatically Interpretable Reinforcement Learning](https://arxiv.org/pdf/1804.02477.pdf) ICML'18
+-->
 
 ### Week 10
 
