@@ -26,12 +26,12 @@
 |Tue<br/> 2/16  | Type Systems. Type-driven program synthesis. <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | | | |
 |Wed<br/> 2/17  | [Synquid](Reading-List#week-7-synquid) | | 
 |Thu<br/> 2/18  | Refinement Types. Type-driven program synthesis (contd).  <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | |
-|Tue<br/> 2/23  | Imperative programs. Hoare logic. Constraint-based synthesis with loop invariants.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | |
+|Tue<br/> 2/23  | Imperative programs. Hoare logic. Constraint-based synthesis with loop invariants.  <br/>[\[Slides\]](../blob/master/lectures/Lecture12.pdf) | |
 |Wed<br/> 2/24  | [SuSLik](Reading-List#week-8-suslik) | | 
 |Thu<br/> 2/25  | Separation logic. Deductive synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture14.pdf) | |
 | |**Module III: Advanced Topics** | |
 |Tue<br/> 3/2   | Guest lecture by [Loris D'Antoni](https://pages.cs.wisc.edu/~loris/): Synthesis with quantitative objectives. Unrealizability. |  |
-|Wed<br/> 3/3   | TBD  | | 
+|Wed<br/> 3/3   | [Nope](Reading-List#week-9-nope)  | | 
 |Thu<br/> 3/4   | Guest lecture by [Loris D'Antoni](https://pages.cs.wisc.edu/~loris/): Synthesis with probabilistic constraints. | |
 |Tue<br/> 3/9  | TBD | |
 |Wed<br/> 3/10  | TBD | | 
