@@ -28,7 +28,7 @@
 |Thu<br/> 2/18  | Refinement Types. Type-driven program synthesis (contd).  <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | |
 |Tue<br/> 2/23  | Imperative programs. Hoare logic. Constraint-based synthesis with loop invariants.  <br/>[\[Slides\]](../blob/master/lectures/Lecture12.pdf) | |
 |Wed<br/> 2/24  | [SuSLik](Reading-List#week-8-suslik) | | 
-|Thu<br/> 2/25  | Separation logic. Deductive synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture14.pdf) | |
+|Thu<br/> 2/25  | Separation logic. Deductive synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | |
 | |**Module III: Advanced Topics** | |
 |Tue<br/> 3/2   | Guest lecture by [Loris D'Antoni](https://pages.cs.wisc.edu/~loris/): Synthesis with quantitative objectives. Unrealizability. |  |
 |Wed<br/> 3/3   | [Nope](Reading-List#week-9-nope)  | | 
