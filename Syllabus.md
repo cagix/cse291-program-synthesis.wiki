@@ -30,9 +30,9 @@
 |Wed<br/> 2/24  | [SuSLik](Reading-List#week-8-suslik) | | 
 |Thu<br/> 2/25  | Separation logic. Deductive synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | |
 | |**Module III: Advanced Topics** | |
-|Tue<br/> 3/2   | Guest lecture by [Loris D'Antoni](https://pages.cs.wisc.edu/~loris/): Synthesis with quantitative objectives. Unrealizability. |  |
+|Tue<br/> 3/2   | Guest lecture by [Loris D'Antoni](https://pages.cs.wisc.edu/~loris/): Synthesis with quantitative objectives. Unrealizability. <br/>[\[Slides\]](../blob/master/lectures/Lecture14-Loris.pdf) |  |
 |Wed<br/> 3/3   | [Nope](Reading-List#week-9-nope)  | | 
-|Thu<br/> 3/4   | Guest lecture by [Loris D'Antoni](https://pages.cs.wisc.edu/~loris/): Synthesis with probabilistic constraints. | |
+|Thu<br/> 3/4   | Guest lecture by [Loris D'Antoni](https://pages.cs.wisc.edu/~loris/): Synthesis with probabilistic constraints. <br/>[\[Slides\]](../blob/master/lectures/Lecture14-Loris.pdf) | |
 |Tue<br/> 3/9  | TBD | |
 |Wed<br/> 3/10  | TBD | | 
 |Thu<br/> 3/11  | TBD| |
