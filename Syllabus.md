@@ -33,9 +33,9 @@
 |Tue<br/> 3/2   | Guest lecture by [Loris D'Antoni](https://pages.cs.wisc.edu/~loris/): Synthesis with quantitative objectives. Unrealizability. <br/>[\[Slides\]](../blob/master/lectures/Lecture14-Loris.pdf) |  |
 |Wed<br/> 3/3   | [Nope](Reading-List#week-9-nope)  | | 
 |Thu<br/> 3/4   | Guest lecture by [Loris D'Antoni](https://pages.cs.wisc.edu/~loris/): Synthesis with probabilistic constraints. <br/>[\[Slides\]](../blob/master/lectures/Lecture14-Loris.pdf) | |
-|Tue<br/> 3/9  | TBD | |
-|Wed<br/> 3/10  | TBD | | 
-|Thu<br/> 3/11  | TBD| |
+|Tue<br/> 3/9  | User interaction in synthesis. | |
+|Wed<br/> 3/10  | [Regae](Reading-List#week-10-regae)| | 
+|Thu<br/> 3/11  | User interaction in synthesis (cont.) | |
 |Tue<br/> 3/16<br/> 3-6pm |*Project Presentations*.| Presentation |
 |Fri<br/> 3/19 | | Report |
 
