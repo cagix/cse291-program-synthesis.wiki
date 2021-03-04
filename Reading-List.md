@@ -109,7 +109,12 @@ Kevin Ellis, Daniel Ritchie, Armando Solar-Lezama, Josh Tenenbaum:
 - Compare their way of guiding search by probabilities with the one used in Euphony.
 -->
 
-### Week 10: TBD
+### Week 10: Regae
+
+Tianyi Zhang, London Lowmanstone, Xinyu Wang, Elena L. Glassman:
+[Interactive Program Synthesis by Augmented Examples](https://glassmanlab.seas.harvard.edu/papers/ips_augex_uist20.pdf). UIST'20
+
+**Questions:** TBD
 
 <!-- 
 GIM
