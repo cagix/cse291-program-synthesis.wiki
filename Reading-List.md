@@ -114,7 +114,11 @@ Kevin Ellis, Daniel Ritchie, Armando Solar-Lezama, Josh Tenenbaum:
 Tianyi Zhang, London Lowmanstone, Xinyu Wang, Elena L. Glassman:
 [Interactive Program Synthesis by Augmented Examples](https://glassmanlab.seas.harvard.edu/papers/ips_augex_uist20.pdf). UIST'20
 
-**Questions:** TBD
+**Questions:**
+- What does Regae use as behavioral constraints? Structural constraint? Search strategy?
+- Does the _semantic augmentation_ technique help enhance behavioral or structural constraints (or something else)? What about _data augmentation_?
+- Line 10 in Algorithm 1 prunes a partial regex when it is infeasible, but the paper does not focus on how infeasibility is determined. Can you come up with a condition when a partial regex can be soundly rejected? Use the regex `concat(<num>,e2)` as an example.
+- In the user study, they randomize the order in which the two tool variants are presented to a participant (i.e. control then treatment or treatment then control). Why is this important?
 
 <!-- 
 GIM
