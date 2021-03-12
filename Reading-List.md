@@ -326,9 +326,22 @@ Verma, Murali, Singh, Kohli, Chaudhuri. [Programmatically Interpretable Reinforc
 
 ### Week 10
 
-Hila Peleg, Shachar Itzhaky, Sharon Shoham: [Abstraction-Based Interaction Model for Synthesis](http://cseweb.ucsd.edu/~hpeleg/model-vmcai18.pdf) VMCAI'18
-
 Sarah E. Chasins, Maria Mueller, Rastislav Bodík: [Rousillon: Scraping Distributed Hierarchical Web Data](https://schasins.com/assets/papers/rousillon.pdf) UIST'18
+
+Ian Drosos, Titus Barik, Philip J. Guo, Robert DeLine, Sumit Gulwani: [Wrex: A Unified Programming-by-Example Interaction for Synthesizing Readable  Code for Data Scientists](https://www.microsoft.com/en-us/research/uploads/prod/2020/03/chi20c-sub4932-cam-i16.pdf). CHI'20
+
+Kasra Ferdowsifard, Allen Ordookhanians, Hila Peleg, Sorin Lerner, Nadia Polikarpova: [Small-Step Live Programming by Example](https://cseweb.ucsd.edu/~npolikarpova/publications/uist20.pdf). UIST'20
+
+Michael B. James, Zheng Guo, Ziteng Wang, Shivani Doshi, Hila Peleg, Ranjit Jhala, Nadia Polikarpova: [Digging for Fold: Synthesis-Aided API Discovery for Haskell](https://cseweb.ucsd.edu/~npolikarpova/publications/oopsla20-hplus.pdf). OOPSLA'20.
+
+Hila Peleg, Roi Gabay, Shachar Itzhaky, Eran Yahav: [Programming with a Read-Eval-Synth Loop](https://cseweb.ucsd.edu/~hpeleg/resl-oopsla20.pdf).
+OOPSLA 2020
+
+Hila Peleg, Sharon Shoham, Eran Yahav: [Programming Not Only by Example](https://cseweb.ucsd.edu/~hpeleg/icse18-gim-synthesis.pdf). ICSE 2018
+
+Hila Peleg, Shachar Itzhaky, Sharon Shoham: [Abstraction-Based Interaction Model for Synthesis](http://cseweb.ucsd.edu/~hpeleg/model-vmcai18.pdf). VMCAI'18
+
+
 
 <!--
 
