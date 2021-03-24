@@ -1,3 +1,14 @@
+## 2021
+
+The following course projects have been completed as a result of this class in Winter 2021
+
+### babble: Library learning with e-graphs
+*David Cao*
+
+Library learning is a general technique for extracting out common auxiliary functions present across a set of input programs. Because of its generality, library learning has found use across a variety of domains, including in augmented program synthesis and graphical structure analysis. However, existing library learning solutions require a trade-off between exhaustiveness (being able to find more hidden common auxiliary functions, but at extremely high compute cost) and speed (being able to find trivial common functions quickly, but being unable to find less trivial common subroutines). Our work uses egg, an efficient implementation of e-graphs in Rust, to create a more efficient library learning approach targeted towards a simple graphical DSL. We evaluate the effectiveness of babble, a prototype which implements this approach, and evaluate its effectiveness on a set of simple library learning examples.
+
+[github](https://github.com/dcao/babble)
+
 ## 2020
 
 The following course projects have been completed as a result of this class in Winter 2020
