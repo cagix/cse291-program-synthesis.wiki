@@ -9,6 +9,23 @@ Library learning is a general technique for extracting out common auxiliary func
 
 [github](https://github.com/dcao/babble)
 
+### Unroll Prioritization for A* in Euphony
+
+*Bili Dong, Mac Lee*
+
+Euphony utilizes A* together with PHOG to prioritize the search in program synthesis, which is successful with SyGuS benchmarks. Inspired by AO*, we noticed that Euphony's fixed, left-first unroll policy can be made more flexible to allow for a general unroll prioritization. In this project, we explore several different unroll policies and demonstrate synthesizer performance difference under these policies.
+
+[standalone implementation](https://github.com/macthecadillac/PEUsolver)
+[fork of Euphony](https://github.com/qobilidop/euphony)
+
+### Programming by Partial Examples
+
+*Ruanqianqian (Lisa) Huang*
+
+A common and intuitive user-synthesizer interaction model (IM) is Programming-by-Example, where the user provides output examples to specify the desired program's behavior on the inputs. However, providing large examples can be tedious. This paper presents Programming by Partial Examples (PBPE), a new IM where the user can provide partial output specifications which are completed by the synthesizer. We pose the following research question: _Would a PBPE synthesizer be more usable than one that requires full outputs?_ A pilot study (N=4) on PopPy, a PBPE synthesizer, shows that it can be more usable because (1) partial output specifications were used extensively and did not increase confusion, and (2) users spent less time per synthesis call providing specifications with PopPy. Results from the pilot study also suggest refinement to the study design.
+
+[github](https://github.com/KasraF/SnipPy/tree/poppy)
+
 ## 2020
 
 The following course projects have been completed as a result of this class in Winter 2020
