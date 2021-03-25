@@ -11,7 +11,7 @@ Library learning is a general technique for extracting out common auxiliary func
 
 ### Unroll Prioritization for A* in Euphony
 
-*Bili Dong, Mac Lee*
+*Bili Dong and Mac Lee*
 
 Euphony utilizes A* together with PHOG to prioritize the search in program synthesis, which is successful with SyGuS benchmarks. Inspired by AO*, we noticed that Euphony's fixed, left-first unroll policy can be made more flexible to allow for a general unroll prioritization. In this project, we explore several different unroll policies and demonstrate synthesizer performance difference under these policies.
 
@@ -25,6 +25,22 @@ Euphony utilizes A* together with PHOG to prioritize the search in program synth
 A common and intuitive user-synthesizer interaction model (IM) is Programming-by-Example, where the user provides output examples to specify the desired program's behavior on the inputs. However, providing large examples can be tedious. This paper presents Programming by Partial Examples (PBPE), a new IM where the user can provide partial output specifications which are completed by the synthesizer. We pose the following research question: _Would a PBPE synthesizer be more usable than one that requires full outputs?_ A pilot study (N=4) on PopPy, a PBPE synthesizer, shows that it can be more usable because (1) partial output specifications were used extensively and did not increase confusion, and (2) users spent less time per synthesis call providing specifications with PopPy. Results from the pilot study also suggest refinement to the study design.
 
 [github](https://github.com/KasraF/SnipPy/tree/poppy)
+
+### Guiding Synthesis by Generating Examples with Strings
+
+*Chunyu Xia and Zac Blanco*
+
+A key challenge with program synthesis when using Programming by Example (PBE) is generating enough examples in the set of constraints such that the synthesized program conforms to a user’s actual desired specifications. In this work we build a system described by [Laich et al.](https://www.research-collection.ethz.ch/handle/20.500.11850/466244). The original work focused on synthesizing
+code for UI layouts in Android applications with minimal examples. Our project attempts to apply the concepts from that system into
+the domain of strings on SyGuS problems.
+
+[github](https://github.com/zacblanco/cse291w21)
+
+### Instantiating Conflict Driven Synthesis on Strings
+
+*Nathan Liittschwager, Zhiyuan Guo, and Liu Le*
+
+This project explores the instantiation of the Neo algorithm on a new domain. The Neo algorithm is an enumerative program synthesizer whose architecture intentionally resembles that of a *conflict-driven clause learning* SAT solver in that the synthesizer can actually learn the *root cause* of failed synthesis attempts, and then utilize that knowledge to prune the search space. One of Neo's reputed strengths is its flexibility and adaptivity to new domains. To this end, we adapt Neo to work on the Programming by Example Strings + LIA track for SyGuS by developing a custom component specification for the SyGuS Strings + LIA grammar in terms of Presburger Arithmetic formulas. We also adapt the search strategy to use a Probabilistic Context Free Grammar. We rigorously test the performance of this new instantiation of Neo on the 2018 SyGuS competition benchmarks, and find that the *conflict-driven learning* framework towards synthesis shows promise for future research efforts.
 
 ## 2020
 
