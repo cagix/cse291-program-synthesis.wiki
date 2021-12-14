@@ -1,4 +1,4 @@
-See [Canvas](https://canvas.ucsd.edu/courses/21797)
+See [Canvas](https://canvas.ucsd.edu/courses/32797/announcements)
 
 <!--
 ## 2020
