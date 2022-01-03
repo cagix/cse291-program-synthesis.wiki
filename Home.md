@@ -2,7 +2,7 @@
 
 **Instructor:** [Nadia Polikarpova](https://cseweb.ucsd.edu/~npolikarpova/) <br/>
 **Time:** Tuesdays and Thursdays 3:30-4:50 PM <br/>
-**Location:** CSE 4140 <br/>
+**Location:** ~~CSE 4140~~ [Zoom](https://ucsd.zoom.us/j/98308509044) <br/>
 **Office Hours:** after class <br/> 
 **Discussions:** on [Canvas](https://canvas.ucsd.edu/courses/32797/discussion_topics)
 
@@ -17,5 +17,3 @@ The course material is organized into three modules:
 
 There is no Piazza page for this course. To ask a question, use the [issue tracker](https://github.com/nadia-polikarpova/cse291-program-synthesis/issues).
 -->
-
-<img src="http://db.ucsd.edu/wp-content/uploads/2015/05/CSELogo_full.gif" height="80px">
