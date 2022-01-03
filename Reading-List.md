@@ -10,8 +10,6 @@ Rajeev Alur, Arjun Radhakrishna, Abhishek Udupa: [Scaling Enumerative Program Sy
 - What are the main two pruning/decomposition techniques EUSolver uses to speed up the search? What enables these techniques?
 - What would a naive alternative to decision tree learning be for synthesizing branch conditions? What are the disadvantages of this alternative?
 
-[Submit review here](https://forms.gle/zyneEDBTCe3oDxHK6)
-
 ### Week 3: Euphony
 
 Woosuk Lee, Kihong Heo, Rajeev Alur, Mayur Naik: [Accelerating Search-Based Program Synthesis usingLearned Probabilistic Models](https://www.cis.upenn.edu/~alur/PLDI18.pdf). PLDI'18
@@ -25,8 +23,6 @@ Woosuk Lee, Kihong Heo, Rajeev Alur, Mayur Naik: [Accelerating Search-Based Prog
 
 - Consider Theorem 3.7. Give an example of sentential forms `n_i`, `n_j` and set of points `pts` such that `n_i` and `n_j` are equivalent on `pts` but not weakly equivalent.
 
-[Submit review here](https://forms.gle/AuahNHLpwP4wRgGq9)
-
 ### Week 4: BlinkFill
 
 Rishabh Singh: [BlinkFill: Semisupervised Programming By Example for Syntactic String Transformations](http://www.vldb.org/pvldb/vol9/p816-singh.pdf). VLDB'16
@@ -39,8 +35,6 @@ Rishabh Singh: [BlinkFill: Semisupervised Programming By Example for Syntactic S
     - "Principles of Programming Languages (POPL), 2020, New Orleans LA" -> "POPL 2020",    
 - As described in the paper, the position expressions of the BlinkFill DSL only support matching a single token from Table 1, e.g. `C`. Could we extend the algorithm to support sequences of tokens, e.g. `C ws $` to match caps followed by whitespace follows by end of string? How would this change the construction and intersection of input data graphs (use Fig 6 as an example).
 
-[Submit review here](https://forms.gle/9Cuo7hWgvYrG2anA8)
-
 ### Week 5: Brahma
 
 Sumit  Gulwani, Susmit  Jha, Ashish  Tiwari, Ramarathnam  Venkatesan: [Synthesis of loop-free programs](http://www.csl.sri.com/users/tiwari/papers/pldi2011-bitvector.pdf). PLDI'11
@@ -50,8 +44,6 @@ Sumit  Gulwani, Susmit  Jha, Ashish  Tiwari, Ramarathnam  Venkatesan: [Synthesis
 - Is it possible to specify Brahma's structural constraints in the SyGuS format (as a grammar)? Is yes, show a small example. If no, explain why.
 - Consider the following modification of Brahma's synthesis problem: you are given `N` components, but your program is only allowed to use any `K` of them (for a fixed `K <= N`). How would you modify the SMT encoding in section 5 to enforce this restriction?
 
-[Submit review here](https://forms.gle/V46pDxQMNBTXmRpR9)
-
 ### Week 6: Sketch
 Armando Solar-Lezama: [Program sketching](https://link.springer.com/content/pdf/10.1007%2Fs10009-012-0249-7.pdf). STTT’13
 
@@ -60,8 +52,6 @@ Armando Solar-Lezama: [Program sketching](https://link.springer.com/content/pdf/
 - Compare structural constraints of Sketch with those in SyGuS (i.e. CFGs) and in Brahma; which of those are more expressive?
 - Consider extending the Sketch language with a new command, `abort`, that makes the program fail unconditionally. What should the denotational semantics of this command be, i.e. <a href="https://www.codecogs.com/eqnedit.php?latex=\mathcal{C}[[abort]]^{\tau}\langle&space;\sigma,&space;\Phi\rangle&space;=&space;?" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\mathcal{C}[[abort]]^{\tau}\langle&space;\sigma,&space;\Phi\rangle&space;=&space;?" title="\mathcal{C}[[abort]]^{\tau}\langle \sigma, \Phi\rangle = ?" /></a>
 - Give an example of a *satisfiable* synthesis constraint that violates the Bounded Observation Hypothesis, and hence cannot be efficiently solved by CEGIS. More precisely, give an example of a formula *Q(c, x)*, where *c*, *x* are bit-vectors of size *n*, such that solving the constraint <a href="https://www.codecogs.com/eqnedit.php?latex=\exists&space;c.\forall&space;x.&space;Q(c,x)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\exists&space;c.\forall&space;x.&space;Q(c,x)" title="\exists c.\forall x. Q(c,x)" /></a> in the worst case would require <a href="https://www.codecogs.com/eqnedit.php?latex=2^n" target="_blank"><img src="https://latex.codecogs.com/gif.latex?2^n" title="2^n" /></a> CEGIS iterations. 
-
-[Submit review here](https://forms.gle/94qcYaugWdqESuv99)
 
 ### Week 7: Synquid
 Nadia Polikarpova, Ivan Kuraj, Armando Solar-Lezama: [Program synthesis from Polymorphic Refinement Types](https://cseweb.ucsd.edu/~npolikarpova/publications/pldi16.pdf). PLDI’16
@@ -75,8 +65,6 @@ Nadia Polikarpova, Ivan Kuraj, Armando Solar-Lezama: [Program synthesis from Pol
   1. `nats ?? :: List Pos`, where `nats :: n:Nat -> {List Nat| len ν = n}`, `Nat = {Int | ν >= 0}`, `Pos = {Int | ν > 0}` 
 - Compare Synquid's condition abduction mechanism to the one from EUSolver.
 
-[Submit review here](https://forms.gle/MD7fC8NARvNMwKFC7)
-
 
 ### Week 8: SuSLik
 Nadia Polikarpova, Ilya Sergey: [Structuring the Synthesis of Heap-Manipulating Programs](https://cseweb.ucsd.edu/~npolikarpova/publications/suslik.pdf). POPL’19
@@ -86,8 +74,11 @@ Nadia Polikarpova, Ilya Sergey: [Structuring the Synthesis of Heap-Manipulating 
 - Consider Frame rules in Fig. 1. This rule in general would not be sound if our programming language had mutable variables and assignment statements (such as `x := 1`). Why not? Give an example of a specification where it would be incorrect to apply the Frame rule in such an extended language.
 - Sec 5.1 introduces the *invertible rule* optimization. Why is the Frame rule not invertible?
 
-[Submit review here](https://forms.gle/BU5PvKuDUhyR1Cwn8)
+### Week 9: TBD
 
+### Week 10: TBD
+
+ <!--
 ### Week 9: Nope
 
 Qinheping Hu, Jason Breck, John Cyphert, Loris D’Antoni, Thomas Reps; [Proving Unrealizability for Syntax-Guided Synthesis](https://link.springer.com/chapter/10.1007/978-3-030-25540-4_18) CAV'19
@@ -98,6 +89,7 @@ Qinheping Hu, Jason Breck, John Cyphert, Loris D’Antoni, Thomas Reps; [Proving
 - Why is unrealizability harder than synthesis?
 
 [Submit review here](https://forms.gle/fRu4NdzkHuZi6H1d7)
+-->
 
 <!--
 Week 9: Graphics Programs
@@ -109,6 +101,7 @@ Kevin Ellis, Daniel Ritchie, Armando Solar-Lezama, Josh Tenenbaum:
 - Compare their way of guiding search by probabilities with the one used in Euphony.
 -->
 
+<!--
 ### Week 10: Regae
 
 Tianyi Zhang, London Lowmanstone, Xinyu Wang, Elena L. Glassman:
@@ -121,6 +114,7 @@ Tianyi Zhang, London Lowmanstone, Xinyu Wang, Elena L. Glassman:
 - In the user study, they randomize the order in which the two tool variants are presented to a participant (i.e. control then treatment or treatment then control). Why is this important?
 
 [Submit review here](https://forms.gle/p45rkzyXcqF2udUA9)
+-->
 
 <!-- 
 GIM
@@ -289,11 +283,11 @@ Reynolds, Deters, Kuncak, Tinelli, Barrett: [Counterexample-Guided Quantifier In
 
 ### Week 9
 
-Aws Albarghouthi, Loris D’Antoni, Samuel Drews: [Repairing Decision-Making Programs UnderUncertainty](http://pages.cs.wisc.edu/~aws/papers/cav17)
+TBD
 
 <!--
 
-### Week 9
+Aws Albarghouthi, Loris D’Antoni, Samuel Drews: [Repairing Decision-Making Programs UnderUncertainty](http://pages.cs.wisc.edu/~aws/papers/cav17)
 
 Loncaric, Torlak, Ernst: [Fast synthesis of fast collections](https://homes.cs.washington.edu/~mernst/pubs/collection-synthesis-pldi2016.pdf). PLDI'16
 
@@ -326,6 +320,10 @@ Verma, Murali, Singh, Kohli, Chaudhuri. [Programmatically Interpretable Reinforc
 
 ### Week 10
 
+TBD
+
+<!--
+
 Sarah E. Chasins, Maria Mueller, Rastislav Bodík: [Rousillon: Scraping Distributed Hierarchical Web Data](https://schasins.com/assets/papers/rousillon.pdf) UIST'18
 
 Ian Drosos, Titus Barik, Philip J. Guo, Robert DeLine, Sumit Gulwani: [Wrex: A Unified Programming-by-Example Interaction for Synthesizing Readable  Code for Data Scientists](https://www.microsoft.com/en-us/research/uploads/prod/2020/03/chi20c-sub4932-cam-i16.pdf). CHI'20
@@ -340,7 +338,7 @@ OOPSLA 2020
 Hila Peleg, Sharon Shoham, Eran Yahav: [Programming Not Only by Example](https://cseweb.ucsd.edu/~hpeleg/icse18-gim-synthesis.pdf). ICSE 2018
 
 Hila Peleg, Shachar Itzhaky, Sharon Shoham: [Abstraction-Based Interaction Model for Synthesis](http://cseweb.ucsd.edu/~hpeleg/model-vmcai18.pdf). VMCAI'18
-
+-->
 
 
 <!--
