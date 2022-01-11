@@ -208,6 +208,8 @@ Barke, Peleg, Polikarpova. [Just-in-Time Learning for Bottom-Up Enumerative Synt
 
 Phothilimthana, Thakur, Bodik, Dhurjati: [Scaling Up Superoptimization](https://people.eecs.berkeley.edu/~mangpo/www/papers/lens-asplos16.pdf). ASPLOS’16
 
+Lee: [Combining the top-down propagation and bottom-up enumeration for inductive program synthesis](https://dl.acm.org/doi/10.1145/3434335) POPL'21
+
 Smith, Albarghouthi [Program Synthesis with Equivalence Reduction](http://pages.cs.wisc.edu/~aws/papers/vmcai19.pdf). VMCAI'19
 
 Feser, Chaudhuri, Dillig: [Synthesizing Data Structure Transformations from Input-Output Examples](http://www.cs.utexas.edu/~isil/pldi15b.pdf). PLDI 2015
