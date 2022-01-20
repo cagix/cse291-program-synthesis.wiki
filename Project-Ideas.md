@@ -1,5 +1,6 @@
 Here are some project ideas, roughly in the order of increasing difficulty / scope. For all projects that involve applying synthesis in a new domain, the *default* is to use an existing synthesis framework such as Sketch, Rosette, or PROSE, but you can also implement a synthesizer from scratch if you feel up to task. You can also take a look at the [[completed projects|Completed-Projects]] and implement an alternative solution for one of them. Please talk to us before deciding on your project topic.
 
+* Reproduce experimental results from any paper we read.
 * **CEGIS:** Re-implement a symbolic program synthesizer based on a CEGIS loop. Your synthesizer must accept input in the [Sygus](http://sygus.org/) format.
 * **Extending Probe:** [Probe](https://cseweb.ucsd.edu/~npolikarpova/publications/oopsla20-probe.pdf) is a SyGus solver that performs weighted bottom-up search with weights learned on the fly, from partial solutions. You can consider extending Probe in several ways:
   * Pre-learned weights: Currently Probe always starts with a uniform grammar, but you can consider starting with a pre-learned PCFG and compare results.
