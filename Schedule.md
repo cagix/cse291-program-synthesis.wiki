@@ -9,7 +9,7 @@
 |Wed<br/> 1/12  | [EUSolver](Reading-List#week-2-eusolver) | | 
 |Thu<br/> 1/13  | Search space pruning: top-down constraint propagation. Condition abduction. EUSolver discussion. <br/>[\[Slides\]](../blob/master/lectures/Lecture03.pdf)
 |Fri<br/> 1/14  | | Teams |
-|Tue<br/> 1/18  | Search space prioritization. Probabilistic models of code. Weighted enumerative search.<br/>[\[Slides\]](../blob/master/lectures/Lecture04.pdf) | |
+|Tue<br/> 1/18  | Search space prioritization. Weighted enumerative search.<br/>[\[Slides\]](../blob/master/lectures/Lecture04.pdf) | |
 |Wed<br/> 1/19  | [Euphony](Reading-List#week-3-euphony) | | 
 |Thu<br/> 1/20  | Euphony discussion. | |
 |Tue<br/> 1/25  | Representation-based search: Version-Space Algebra <br/>[\[Slides\]](../blob/master/lectures/Lecture05.pdf) | |
