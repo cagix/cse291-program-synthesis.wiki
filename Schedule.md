@@ -11,12 +11,12 @@
 |Fri<br/> 1/14  | | Teams |
 |Tue<br/> 1/18  | Search space prioritization. Weighted enumerative search.<br/>[\[Slides\]](../blob/master/lectures/Lecture04.pdf) | |
 |Wed<br/> 1/19  | [Euphony](Reading-List#week-3-euphony) | | 
-|Thu<br/> 1/20  | Euphony discussion. | |
-|Tue<br/> 1/25  | Representation-based search: Version-Space Algebra <br/>[\[Slides\]](../blob/master/lectures/Lecture05.pdf) | |
+|Thu<br/> 1/20  | Euphony discussion. Framework demos. Suggested project ideas. | |
+|Tue<br/> 1/25  | Representation-based search: Version-Space Algebra, Finite Tree Automata. <br/>[\[Slides\]](../blob/master/lectures/Lecture05.pdf) | |
 |Wed<br/> 1/26  | [BlinkFill](Reading-List#week-4-blinkfill) | | 
-|Thu<br/> 1/27  | Finite Tree Automata, Type-Transition Nets. BlinkFill discussion. <br/>[\[Slides\]](../blob/master/lectures/Lecture05.pdf)  | |
+|Thu<br/> 1/27  | BlinkFill discussion. Stochastic search, MCMC. <br/>[\[Slides\]](../blob/master/lectures/Lecture06.pdf)  | |
 |Fri<br/> 1/28  | | Proposal |
-|Tue<br/> 2/1   | Stochastic search, MCMC. Constraint Solving: SAT, SMT. <br/>[\[Slides\]](../blob/master/lectures/Lecture06.pdf) [\[Slides\]](../blob/master/lectures/Lecture07.pdf) | |
+|Tue<br/> 2/1   | Constraint Solving: SAT, SMT. <br/>[\[Slides\]](../blob/master/lectures/Lecture07.pdf) | |
 |Wed<br/> 2/2   | [Brahma](Reading-List#week-5-brahma) | | 
 |Thu<br/> 2/3   | Constraint-based search.<br/>[\[Slides\]](../blob/master/lectures/Lecture08.pdf) | |
 | |**Module II: Synthesizing Complex Programs** | |
