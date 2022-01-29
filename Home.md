@@ -2,7 +2,7 @@
 
 **Instructor:** [Nadia Polikarpova](https://cseweb.ucsd.edu/~npolikarpova/) <br/>
 **Time:** Tuesdays and Thursdays 3:30-4:50 PM <br/>
-**Location:** ~~CSE 4140~~ [Zoom](https://ucsd.zoom.us/j/98308509044) <br/>
+**Location:** ~~[Zoom](https://ucsd.zoom.us/j/98308509044)~~ CSE 4140 <br/>
 **Office Hours:** after class <br/> 
 **Discussions:** join [Slack](https://join.slack.com/t/slack-pss9657/shared_invite/zt-11c3x9vb4-7w3huG97MaDuSpfQLEs0Zg)
 
