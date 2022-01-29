@@ -50,6 +50,8 @@ Sumit  Gulwani, Susmit  Jha, Ashish  Tiwari, Ramarathnam  Venkatesan: [Synthesis
 - Is it possible to specify Brahma's structural constraints in the SyGuS format (as a grammar)? Is yes, show a small example. If no, explain why.
 - Consider the following modification of Brahma's synthesis problem: you are given `N` components, but your program is only allowed to use any `K` of them (for a fixed `K <= N`). How would you modify the SMT encoding in section 5 to enforce this restriction?
 
+[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSese-OQ-6uUMetFKvdZw4lidA3YYj3Asqe61pzAh-O1Oe5mug/viewform?usp=sf_link)
+
 ### Week 6: Sketch
 Armando Solar-Lezama: [Program sketching](https://link.springer.com/content/pdf/10.1007%2Fs10009-012-0249-7.pdf). STTT’13
 
