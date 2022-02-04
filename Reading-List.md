@@ -84,9 +84,24 @@ Nadia Polikarpova, Ilya Sergey: [Structuring the Synthesis of Heap-Manipulating 
 - Consider Frame rules in Fig. 1. This rule in general would not be sound if our programming language had mutable variables and assignment statements (such as `x := 1`). Why not? Give an example of a specification where it would be incorrect to apply the Frame rule in such an extended language.
 - Sec 5.1 introduces the *invertible rule* optimization. Why is the Frame rule not invertible?
 
-### Week 9: TBD
+### Week 9: Regae
 
-### Week 10: TBD
+Tianyi Zhang, London Lowmanstone, Xinyu Wang, Elena L. Glassman:
+[Interactive Program Synthesis by Augmented Examples](https://glassmanlab.seas.harvard.edu/papers/ips_augex_uist20.pdf). UIST'20
+
+**Questions:**
+- What does Regae use as behavioral constraints? Structural constraint? Search strategy?
+- Does the _semantic augmentation_ technique help enhance behavioral or structural constraints (or something else)? What about _data augmentation_?
+- Line 10 in Algorithm 1 prunes a partial regex when it is infeasible, but the paper does not focus on how infeasibility is determined. Can you come up with a condition when a partial regex can be soundly rejected? Use the regex `concat(<num>,e2)` as an example.
+- In the user study, they randomize the order in which the two tool variants are presented to a participant (i.e. control then treatment or treatment then control). Why is this important?
+
+### Week 10: Neural
+
+Xinyun Chen, Chang Liu, Dawn Song:
+[Execution-Guided Neural Program Synthesis](https://openreview.net/pdf?id=H1gfOiAqYm). ICLR'19
+
+**Questions:**
+TBD
 
  <!--
 ### Week 9: Nope
@@ -111,20 +126,6 @@ Kevin Ellis, Daniel Ritchie, Armando Solar-Lezama, Josh Tenenbaum:
 - Compare their way of guiding search by probabilities with the one used in Euphony.
 -->
 
-<!--
-### Week 10: Regae
-
-Tianyi Zhang, London Lowmanstone, Xinyu Wang, Elena L. Glassman:
-[Interactive Program Synthesis by Augmented Examples](https://glassmanlab.seas.harvard.edu/papers/ips_augex_uist20.pdf). UIST'20
-
-**Questions:**
-- What does Regae use as behavioral constraints? Structural constraint? Search strategy?
-- Does the _semantic augmentation_ technique help enhance behavioral or structural constraints (or something else)? What about _data augmentation_?
-- Line 10 in Algorithm 1 prunes a partial regex when it is infeasible, but the paper does not focus on how infeasibility is determined. Can you come up with a condition when a partial regex can be soundly rejected? Use the regex `concat(<num>,e2)` as an example.
-- In the user study, they randomize the order in which the two tool variants are presented to a participant (i.e. control then treatment or treatment then control). Why is this important?
-
-[Submit review here](https://forms.gle/p45rkzyXcqF2udUA9)
--->
 
 <!-- 
 GIM
