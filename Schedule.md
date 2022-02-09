@@ -20,12 +20,12 @@
 |Wed<br/> 2/2   | [Brahma](Reading-List#week-5-brahma) | | 
 |Thu<br/> 2/3   | Constraint-based search.<br/>[\[Slides\]](../blob/master/lectures/Lecture08.pdf) | |
 | |**Module II: Synthesizing Complex Programs** | |
-|Tue<br/> 2/8  | Specifications and guarantees. CEGIS.<br/>[\[Slides\]](../blob/master/lectures/Lecture09.pdf) | |
+|Tue<br/> 2/8  | Module I vs II. Rich specifications. Program sketching<br/>[\[Slides\]](../blob/master/lectures/Lecture09.pdf) [\[Slides\]](../blob/master/lectures/Lecture10.pdf)| |
 |Wed<br/> 2/9  | [Sketch](Reading-List#week-6-sketch) | | 
-|Thu<br/> 2/10  | Bounded constraint-based synthesis. Sketch.<br/>[\[Slides\]](../blob/master/lectures/Lecture10.pdf) | |
+|Thu<br/> 2/10  | Program Sketching (cont.).<br/>[\[Slides\]](../blob/master/lectures/Lecture10.pdf) | |
 |Tue<br/> 2/15  | Type Systems. Type-driven program synthesis. <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | | | |
 |Wed<br/> 2/16  | [Synquid](Reading-List#week-7-synquid) | | 
-|Thu<br/> 2/17  | Refinement Types. Type-driven program synthesis (contd).  <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | |
+|Thu<br/> 2/17  | Refinement Types. Type-driven program synthesis (cont.).  <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | |
 |Tue<br/> 2/22  | Imperative programs. Hoare logic. Constraint-based synthesis with loop invariants.  <br/>[\[Slides\]](../blob/master/lectures/Lecture12.pdf) | |
 |Wed<br/> 2/23  | [SuSLik](Reading-List#week-8-suslik) | | 
 |Thu<br/> 2/24  | Separation logic. Deductive synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | |
