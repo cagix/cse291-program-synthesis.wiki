@@ -75,6 +75,7 @@ Nadia Polikarpova, Ivan Kuraj, Armando Solar-Lezama: [Program synthesis from Pol
   1. `nats ?? :: List Pos`, where `nats :: n:Nat -> {List Nat| len ν = n}`, `Nat = {Int | ν >= 0}`, `Pos = {Int | ν > 0}` 
 - Compare Synquid's condition abduction mechanism to the one from EUSolver.
 
+[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSfbe7Mgq7rKPSg7QfabBaW2sJQXjYEG309s3QcBYv-PfFFPAA/viewform?usp=sf_link)
 
 ### Week 8: SuSLik
 Nadia Polikarpova, Ilya Sergey: [Structuring the Synthesis of Heap-Manipulating Programs](https://cseweb.ucsd.edu/~npolikarpova/publications/suslik.pdf). POPL’19
