@@ -250,7 +250,7 @@ Gulwani: [Automating string processing in spreadsheets using input-output exampl
 
 Le, Gulwani: [FlashExtract: a framework for data extraction by examples](https://dl.acm.org/citation.cfm?doid=2594291.2594333). PLDI'14
 
-Polozov, Gulwani: [FlashMeta: a framework for inductive program synthesis](https://homes.cs.washington.edu/~polozov/papers/oopsla2015-flashmeta.pdf). OOPSLA’15
+Polozov, Gulwani: [FlashMeta: a framework for inductive program synthesis](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/12/oopsla15-pbe.pdf). OOPSLA’15
 
 Vijayakumar, Mohta, Polozov, Batra, Jain, Gulwani [Neural-Guided Deductive Search for Real-Time Program Synthesis from Examples](https://www.microsoft.com/en-us/research/uploads/prod/2018/01/main-ml2search.pdf). ICLR'18
 
