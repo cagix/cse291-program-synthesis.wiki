@@ -98,6 +98,8 @@ Tianyi Zhang, London Lowmanstone, Xinyu Wang, Elena L. Glassman:
 - Line 10 in Algorithm 1 prunes a partial regex when it is infeasible, but the paper does not focus on how infeasibility is determined. Can you come up with a condition when a partial regex can be soundly rejected? Use the regex `concat(<num>,e2)` as an example.
 - In the user study, they randomize the order in which the two tool variants are presented to a participant (i.e. control then treatment or treatment then control). Why is this important?
 
+[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSd2pJ-5QaBOz8dU7k2IHC3MWUu_J_by0bk7hHg4XZjO0bwVXA/viewform?usp=sf_link)
+
 ### Week 10: Neural
 
 Xinyun Chen, Chang Liu, Dawn Song:
