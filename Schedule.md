@@ -30,7 +30,7 @@
 |Wed<br/> 2/23  | [SuSLik](Reading-List#week-8-suslik) | | 
 |Thu<br/> 2/24  | Separation logic. Deductive synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | |
 | |**Module III: Advanced Topics** | |
-|Tue<br/> 3/1   | User interaction in synthesis. <br/>[\[Slides\]](../blob/master/lectures/Lecture16.pdf) |  |
+|Tue<br/> 3/1   | User interaction in synthesis. <br/>[\[Slides\]](../blob/master/lectures/Lecture14.pdf) |  |
 |Wed<br/> 3/2   | [Regae](Reading-List#week-9-regae)  | | 
 |Thu<br/> 3/3   | User interaction in synthesis (cont.) | |
 |Tue<br/> 3/8  | Guest lecture by [Alex Polozov](https://alexpolozov.com/): Neural and Neuro-Symbolic synthesis. | |
