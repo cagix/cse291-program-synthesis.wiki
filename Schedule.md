@@ -33,7 +33,7 @@
 |Tue<br/> 3/1   | User interaction in synthesis. <br/>[\[Slides\]](../blob/master/lectures/Lecture14.pdf) |  |
 |Wed<br/> 3/2   | [Regae](Reading-List#week-9-regae)  | | 
 |Thu<br/> 3/3   | User interaction in synthesis (cont.) | |
-|Tue<br/> 3/8  | Guest lecture by [Alex Polozov](https://alexpolozov.com/): Neural and Neuro-Symbolic synthesis. | |
+|Tue<br/> 3/8  | Guest lecture by [Alex Polozov](https://alexpolozov.com/): Neural and Neuro-Symbolic synthesis. <br/>[\[Slides\]](../blob/master/lectures/Lecture15.pdf) | |
 |Wed<br/> 3/9  | [Neural](Reading-List#week-10-neural) | | 
 |Thu<br/> 3/10  | Guest lecture by [Alex Polozov](https://alexpolozov.com/): Neural and Neuro-Symbolic synthesis (cont.)  | |
 |Tue<br/> 3/15<br/> 3-6pm |*Project Presentations*.| Presentation |
