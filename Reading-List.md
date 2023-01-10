@@ -10,7 +10,7 @@ Rajeev Alur, Arjun Radhakrishna, Abhishek Udupa: [Scaling Enumerative Program Sy
 - What are the main two pruning/decomposition techniques EUSolver uses to speed up the search? What enables these techniques?
 - What would a naive alternative to decision tree learning be for synthesizing branch conditions? What are the disadvantages of this alternative?
 
-[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSfPhYl4ax662X51-ASazntHVzCRyCa3i8EPIqEVqVXlhKXlEw/viewform?usp=sf_link)
+[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSfgd2a454uu0TdD6YVKwrcDkLUv_L8omBtAhEaKrKb-bExlkQ/viewform?usp=sf_link)
 
 ### Week 3: Euphony
 
@@ -25,7 +25,7 @@ Woosuk Lee, Kihong Heo, Rajeev Alur, Mayur Naik: [Accelerating Search-Based Prog
 
 - Consider Theorem 3.7. Give an example of sentential forms `n_i`, `n_j` and set of points `pts` such that `n_i` and `n_j` are equivalent on `pts` but not weakly equivalent.
 
-[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSei2aLb9xgOYYEyV6xTfcP2wvjz6adKvLBifgRIM8wct1fV3w/viewform?usp=sf_link)
+[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSdnmEe7vHCVLWgda1UJTiJo5htPbPgauFfuFUE7HUfcbwRZ4w/viewform?usp=sf_link)
 
 ### Week 4: BlinkFill
 
@@ -39,7 +39,7 @@ Rishabh Singh: [BlinkFill: Semisupervised Programming By Example for Syntactic S
     - "Principles of Programming Languages (POPL), 2020, New Orleans LA" -> "POPL 2020",    
 - As described in the paper, the position expressions of the BlinkFill DSL only support matching a single token from Table 1, e.g. `C`. Could we extend the algorithm to support sequences of tokens, e.g. `C ws $` to match caps followed by whitespace follows by end of string? How would this change the construction and intersection of input data graphs (use Fig 6 as an example).
 
-[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSdGI4ICdoHL9qX4wVzjFTYT_3ih3FRRmY091C39PBZ7CbKGhw/viewform?usp=sf_link)
+[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSeWyOi4hNCuZL6zlcgWbPBw5NW0I1zLmgPR4stLkjNYiWHogQ/viewform?usp=sf_link)
 
 ### Week 5: Brahma
 
@@ -50,7 +50,7 @@ Sumit  Gulwani, Susmit  Jha, Ashish  Tiwari, Ramarathnam  Venkatesan: [Synthesis
 - Is it possible to specify Brahma's structural constraints in the SyGuS format (as a grammar)? Is yes, show a small example. If no, explain why.
 - Consider the following modification of Brahma's synthesis problem: you are given `N` components, but your program is only allowed to use any `K` of them (for a fixed `K <= N`). How would you modify the SMT encoding in section 5 to enforce this restriction?
 
-[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSese-OQ-6uUMetFKvdZw4lidA3YYj3Asqe61pzAh-O1Oe5mug/viewform?usp=sf_link)
+[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSd7rZWVoRsLD71csZTlfP-iVThhpLKtaCUycElCmIeGs-p_eg/viewform?usp=sf_link)
 
 ### Week 6: Sketch
 Armando Solar-Lezama: [Program sketching](https://link.springer.com/content/pdf/10.1007%2Fs10009-012-0249-7.pdf). STTT’13
@@ -61,7 +61,7 @@ Armando Solar-Lezama: [Program sketching](https://link.springer.com/content/pdf/
 - Consider extending the Sketch language with a new command, `abort`, that makes the program fail unconditionally. What should the denotational semantics of this command be, i.e. <a href="https://www.codecogs.com/eqnedit.php?latex=\mathcal{C}[[abort]]^{\tau}\langle&space;\sigma,&space;\Phi\rangle&space;=&space;?" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\mathcal{C}[[abort]]^{\tau}\langle&space;\sigma,&space;\Phi\rangle&space;=&space;?" title="\mathcal{C}[[abort]]^{\tau}\langle \sigma, \Phi\rangle = ?" /></a>
 - Give an example of a *satisfiable* synthesis constraint that violates the Bounded Observation Hypothesis, and hence cannot be efficiently solved by CEGIS. More precisely, give an example of a formula *Q(c, x)*, where *c*, *x* are bit-vectors of size *n*, such that solving the constraint <a href="https://www.codecogs.com/eqnedit.php?latex=\exists&space;c.\forall&space;x.&space;Q(c,x)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\exists&space;c.\forall&space;x.&space;Q(c,x)" title="\exists c.\forall x. Q(c,x)" /></a> in the worst case would require <a href="https://www.codecogs.com/eqnedit.php?latex=2^n" target="_blank"><img src="https://latex.codecogs.com/gif.latex?2^n" title="2^n" /></a> CEGIS iterations.
 
-[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSdrWE2PG7cTP_TKeHTxshTuwRR861XrFZCKFiKFaL1oSWXAMQ/viewform?usp=sf_link) 
+[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSeeHVrr_QfpIsG-X0s3uSkQ58U9TWTvj9hfRu0edrHlndf0iA/viewform?usp=sf_link) 
 
 ### Week 7: Synquid
 Nadia Polikarpova, Ivan Kuraj, Armando Solar-Lezama: [Program synthesis from Polymorphic Refinement Types](https://cseweb.ucsd.edu/~npolikarpova/publications/pldi16.pdf). PLDI’16
@@ -75,7 +75,7 @@ Nadia Polikarpova, Ivan Kuraj, Armando Solar-Lezama: [Program synthesis from Pol
   1. `nats ?? :: List Pos`, where `nats :: n:Nat -> {List Nat| len ν = n}`, `Nat = {Int | ν >= 0}`, `Pos = {Int | ν > 0}` 
 - Compare Synquid's condition abduction mechanism to the one from EUSolver.
 
-[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSfbe7Mgq7rKPSg7QfabBaW2sJQXjYEG309s3QcBYv-PfFFPAA/viewform?usp=sf_link)
+[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSdnXlYqW7cEuPWSJHcwvwbQw3Jam-z5ZMjn_7zSuHJwuNSnaQ/viewform?usp=sf_link)
 
 ### Week 8: SuSLik
 Nadia Polikarpova, Ilya Sergey: [Structuring the Synthesis of Heap-Manipulating Programs](https://cseweb.ucsd.edu/~npolikarpova/publications/suslik.pdf). POPL’19
@@ -85,7 +85,7 @@ Nadia Polikarpova, Ilya Sergey: [Structuring the Synthesis of Heap-Manipulating 
 - Consider Frame rules in Fig. 1. This rule in general would not be sound if our programming language had mutable variables and assignment statements (such as `x := 1`). Why not? Give an example of a specification where it would be incorrect to apply the Frame rule in such an extended language.
 - Sec 5.1 introduces the *invertible rule* optimization. Why is the Frame rule not invertible?
 
-[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSfUkDZuH8qbr0VkNd02bGdaa1nwGrZM2oTu-Oz2DhnN_VLXKw/viewform?usp=sf_link)
+[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSdaOiDNNXvfnxz1rOwBjBVLwe6vJsU58rt7YOgWqk9NJfnkAw/viewform?usp=sf_link)
 
 ### Week 9: Regae
 
@@ -98,8 +98,11 @@ Tianyi Zhang, London Lowmanstone, Xinyu Wang, Elena L. Glassman:
 - Line 10 in Algorithm 1 prunes a partial regex when it is infeasible, but the paper does not focus on how infeasibility is determined. Can you come up with a condition when a partial regex can be soundly rejected? Use the regex `concat(<num>,e2)` as an example.
 - In the user study, they randomize the order in which the two tool variants are presented to a participant (i.e. control then treatment or treatment then control). Why is this important?
 
-[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSd2pJ-5QaBOz8dU7k2IHC3MWUu_J_by0bk7hHg4XZjO0bwVXA/viewform?usp=sf_link)
+[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLScRPWqTEaIpf8_HFkbRjTE11SxvXQECMgVTjgZ9MPDDUGyXjw/viewform?usp=sf_link)
 
+### Week 10: TBD
+
+<!--
 ### Week 10: Neural
 
 Xinyun Chen, Chang Liu, Dawn Song:
@@ -110,7 +113,6 @@ None
 
 [Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSfoVn0NhNkpwXCTTW6WGT1owDUBap9SeMi7jg8vMNq_bJFa4w/viewform?usp=sf_link)
 
- <!--
 ### Week 9: Nope
 
 Qinheping Hu, Jason Breck, John Cyphert, Loris D’Antoni, Thomas Reps; [Proving Unrealizability for Syntax-Guided Synthesis](https://link.springer.com/chapter/10.1007/978-3-030-25540-4_18) CAV'19
@@ -355,13 +357,15 @@ Verma, Murali, Singh, Kohli, Chaudhuri. [Programmatically Interpretable Reinforc
 
 ### Week 10
 
+TBD
+
+<!--
 Mark Chen et al. [Evaluating Large Language Models Trained on Code](https://arxiv.org/abs/2107.03374)
 
 Jacob Austin, Augustus Odena, Maxwell Nye, Maarten Bosma, Henryk Michalewski, David Dohan, Ellen Jiang, Carrie Cai, Michael Terry, Quoc Le, Charles Sutton. [Program Synthesis with Large Language Models](https://arxiv.org/abs/2108.07732)
+-->
 
 <!--
-
-Molly Q. Feldman, Yiting Wang, William E. Byrd, François Guimbretière, Erik Andersen: [Towards Answering "Am I On the Right Track?" Automatically using Program Synthesis](https://www.cs.cornell.edu/~molly/splashe2019.pdf) SPLASH-E'19
 
 Torlak, Bodik: [Growing Solver-Aided Languages with ROSETTE](https://homes.cs.washington.edu/~emina/pubs/rosette.onward13.pdf). Onward!’13
 
