@@ -1,6 +1,107 @@
+## 2022
+
+The following course projects have been completed as a result of this class in Winter 2022.
+
+### SnapFill: Extending BlinkFill Towards Conditionals
+
+*SHUHUA XIE, ETHAN NAGOLA, and SHIKHA DIXIT*
+
+Input-output examples are a simple and accessible way of describing program behaviour. We present SnapFill, a
+PBE tool that re-implements the core features of BlinkFill in Python and extends it towards conditionals. While
+not typically used for synthesis, Python as the language of choice allows us to achieve a better understanding
+of the algorithm. Given the goal of synthesizing with relatively few examples, using Python does not pose a
+performance issue. Furthermore, since SnapFill is not integrated with any spreadsheet like tool, the programs
+must be exported somehow in order for the synthesized scripts to be useful. We have chosen to output python
+programs that can process csv files, which we believe is reasonably suited for nearly any application of this
+tool. SnapFill is available at: [https://github.com/shuhua-xie/SnapFill](https://github.com/shuhua-xie/SnapFill)
+
+### Regex+: Synthesizing Regular Expressions from Positive Examples
+
+*MARK BARBONE, ELIZAVETA PERTSEVA, and JOEY RUDEK*
+
+Despite their utility and ubiquity, regular expressions (regexes) are a common pain point for novice and
+experienced programmers alike. Programmers can intuitively provide behavioral descriptions of regexes;
+hence, a popular approach for regex generation is programming by example (PBE). State of the art PBE
+synthesizers typically need negative examples to narrow their search space, which can be difficult for users
+to come up with. Thus we present Regex+, a novel synthesizer which generates regexes from only positive
+examples through a combination of version space algebra (VSA) algorithms extended from BlinkFill [9] and
+ranking techniques informed by logistic regression.
+
+### Demystifying Genetic Programming based Synthesis
+
+*MEGAN CHU, WEI-CHENG HUANG, and MAYANK SHARAN*
+
+Program synthesis for well-specified programs, especially programming by example (PBE), is a well studied area
+with widely accepted solutions that employ constraint-based or enumerative search. Stochastic search methods
+like genetic programming (GP) have had success in the related domain of program repair. However, there have
+been surprisingly limited attempts at applying genetic programming methods to program synthesis tasks or
+performing comparisons on standard benchmarks with existing state-of-the-art methods. In this work, we present
+our implementation of a genetic programming-based synthesizer (GPSolver) for SyGuS PBE tasks. We also present
+a comparison with EUSolver which shows that GPSolver can outperform it in the number of benchmarks solved
+with the correct set of hyperparameters.
+
+### Bottom-up enumeration with egg
+
+*YORK LIU, RUOCHEN WANG, and JIARUI HAN*
+
+In this project we implemented bottom-up enumeration with observational equivalence using egg. Instead of
+storing one program per equivalence class, we store all of the explored inside an e-graph. We implemented
+our method in a tool called EgSolver and compared our method with a baseline solver that only stores one
+program per equivalence class.
+
+### eegg: a Python E-graph Framework
+
+*JIACHEN NIU and XUANDA YANG*
+
+Equality saturation is a powerful technique that operates on e-graph to implement optimizers and program
+synthesizers. Recently, the egg framework improved the equality saturation to make it faster and extensible.
+In our project, we follow the egg paper and re-implement the core algorithm in Python, aiming to provide a
+easy-to-understand and correct framework.
+
+### Sequences in SuSLiK
+
+*ABHISHEK SHARMA and AIDAN DENLINGER*
+
+SuSLik is an implementation of Synthetic Separation Logic (SLL) which is a framework for deductive synthesis
+of imperative programs with pointers. Since the synthesis procedure corresponds to a proof search, the derived
+programs are correct by construction and are guaranteed to satisfy the pre/postconditions in the specification.
+However, these guarantees can only be as strong as the abstractions that SuSLik currently supports in its
+specification language allows. An example of this is that SuSLiK currently supports only Sets and Intervals
+to abstractly model the collection of Integers in a Linked List. Because of this, the programs synthesized by
+SuSLik for operations on Linked Lists like copy and append can only guarantee that the set/range of items in
+the output is the same but cannot guarantee that the correct ordering of items is preserved. In this project we
+modify SuSLik and some of the rules in its underlying logic to allow the use of Sequences in specifications.
+With this, we are now able to synthesize new programs and provide stronger guarantees to the existing
+programs that can take advantage of the properties of Sequences. The code is accessible at 
+[https://github.com/abhishekc-sharma/suslik/tree/wi22-cse291/sequences](https://github.com/abhishekc-sharma/suslik/tree/wi22-cse291/sequences).
+
+### Context exploration through implementation of N-Grams in Euphony
+
+*PATRICK BROWN, RICHARD GU, and ALEX MARTAKIS*
+
+Searching for desired programs in a space of possible programs is a challenge in programming synthesis.
+The tool Euphony, a program built atop of EUSolver, made great strides in effective searches by utilizing a
+Probabilistic High Order Grammar (PHOG) model. In this paper, we demonstrate the robustness of the PHOG
+model in search-based programming synthesis by implementing n-grams in Euphony and comparing the
+benchmark results. Our findings displayed that the n-gram model, while powerful in its own right when
+compared to other models such as Probabilistic Context Free Grammar (PCFG), was not as effective and
+efficient as the PHOG model for a majority of the benchmarks.
+
+### E-graphs in bottom-up CEGIS
+
+*WEICHEN LIU and DUN MA*
+
+Pruning based on observational equvalence is a common practices in program synthesis with a bottom-up
+enumerative search strategy. While such technique can effectively reduce the search space, the terms that leads
+to the correct programs can be discarded mistakenly due to limited observations. Therefore, in the situation
+where the observations are constantly updated, e.g. CEGIS, simply discarding the observational equivalent
+terms can be undesired. In this project, we explored utilizing egg, a rust implementation of e-graphs data
+structure, for observation equivalence reduction in a bottom-up enumerative synthesizer within CEGIS. We
+evaluate different variants of egg integration on a bit-vector benchmark in the SyGuS project. 
+
 ## 2021
 
-The following course projects have been completed as a result of this class in Winter 2021
+The following course projects have been completed as a result of this class in Winter 2021.
 
 ### babble: Library learning with e-graphs
 *David Cao*
