@@ -213,7 +213,7 @@ Yaghmazadeh, Wang, Dillig, Dillig: [SQLizer: Query Synthesis from Natural Langua
 
 Gulwani: [Dimensions in Program Synthesis](https://dl.acm.org/citation.cfm?id=1836091). PPDP'10
 
-Alur, Bodík, Juniwal, Martin, Raghothaman, Seshia, Singh, Solar-Lezama, Torlak, Udupa: [Syntax-guided synthesis](http://sygus.seas.upenn.edu/files/sygus_extended.pdf). FMCAD'13
+Alur, Bodík, Juniwal, Martin, Raghothaman, Seshia, Singh, Solar-Lezama, Torlak, Udupa: [Syntax-guided synthesis](https://www.cis.upenn.edu/~alur/SyGuS13.pdf). FMCAD'13
 
 ### Week 2
 
