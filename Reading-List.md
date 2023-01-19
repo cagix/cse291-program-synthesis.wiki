@@ -39,8 +39,6 @@ Rishabh Singh: [BlinkFill: Semisupervised Programming By Example for Syntactic S
     - "Principles of Programming Languages (POPL), 2020, New Orleans LA" -> "POPL 2020",    
 - As described in the paper, the position expressions of the BlinkFill DSL only support matching a single token from Table 1, e.g. `C`. Could we extend the algorithm to support sequences of tokens, e.g. `C ws $` to match caps followed by whitespace follows by end of string? How would this change the construction and intersection of input data graphs (use Fig 6 as an example).
 
-[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSeWyOi4hNCuZL6zlcgWbPBw5NW0I1zLmgPR4stLkjNYiWHogQ/viewform?usp=sf_link)
-
 ### Week 5: Brahma
 
 Sumit  Gulwani, Susmit  Jha, Ashish  Tiwari, Ramarathnam  Venkatesan: [Synthesis of loop-free programs](http://www.csl.sri.com/users/tiwari/papers/pldi2011-bitvector.pdf). PLDI'11
@@ -50,8 +48,6 @@ Sumit  Gulwani, Susmit  Jha, Ashish  Tiwari, Ramarathnam  Venkatesan: [Synthesis
 - Is it possible to specify Brahma's structural constraints in the SyGuS format (as a grammar)? Is yes, show a small example. If no, explain why.
 - Consider the following modification of Brahma's synthesis problem: you are given `N` components, but your program is only allowed to use any `K` of them (for a fixed `K <= N`). How would you modify the SMT encoding in section 5 to enforce this restriction?
 
-[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSd7rZWVoRsLD71csZTlfP-iVThhpLKtaCUycElCmIeGs-p_eg/viewform?usp=sf_link)
-
 ### Week 6: Sketch
 Armando Solar-Lezama: [Program sketching](https://link.springer.com/content/pdf/10.1007%2Fs10009-012-0249-7.pdf). STTT’13
 
@@ -60,8 +56,6 @@ Armando Solar-Lezama: [Program sketching](https://link.springer.com/content/pdf/
 - Compare structural constraints of Sketch with those in SyGuS (i.e. CFGs) and in Brahma; which of those are more expressive?
 - Consider extending the Sketch language with a new command, `abort`, that makes the program fail unconditionally. What should the denotational semantics of this command be, i.e. <a href="https://www.codecogs.com/eqnedit.php?latex=\mathcal{C}[[abort]]^{\tau}\langle&space;\sigma,&space;\Phi\rangle&space;=&space;?" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\mathcal{C}[[abort]]^{\tau}\langle&space;\sigma,&space;\Phi\rangle&space;=&space;?" title="\mathcal{C}[[abort]]^{\tau}\langle \sigma, \Phi\rangle = ?" /></a>
 - Give an example of a *satisfiable* synthesis constraint that violates the Bounded Observation Hypothesis, and hence cannot be efficiently solved by CEGIS. More precisely, give an example of a formula *Q(c, x)*, where *c*, *x* are bit-vectors of size *n*, such that solving the constraint <a href="https://www.codecogs.com/eqnedit.php?latex=\exists&space;c.\forall&space;x.&space;Q(c,x)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\exists&space;c.\forall&space;x.&space;Q(c,x)" title="\exists c.\forall x. Q(c,x)" /></a> in the worst case would require <a href="https://www.codecogs.com/eqnedit.php?latex=2^n" target="_blank"><img src="https://latex.codecogs.com/gif.latex?2^n" title="2^n" /></a> CEGIS iterations.
-
-[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSeeHVrr_QfpIsG-X0s3uSkQ58U9TWTvj9hfRu0edrHlndf0iA/viewform?usp=sf_link) 
 
 ### Week 7: Synquid
 Nadia Polikarpova, Ivan Kuraj, Armando Solar-Lezama: [Program synthesis from Polymorphic Refinement Types](https://cseweb.ucsd.edu/~npolikarpova/publications/pldi16.pdf). PLDI’16
@@ -75,8 +69,6 @@ Nadia Polikarpova, Ivan Kuraj, Armando Solar-Lezama: [Program synthesis from Pol
   1. `nats ?? :: List Pos`, where `nats :: n:Nat -> {List Nat| len ν = n}`, `Nat = {Int | ν >= 0}`, `Pos = {Int | ν > 0}` 
 - Compare Synquid's condition abduction mechanism to the one from EUSolver.
 
-[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSdnXlYqW7cEuPWSJHcwvwbQw3Jam-z5ZMjn_7zSuHJwuNSnaQ/viewform?usp=sf_link)
-
 ### Week 8: SuSLik
 Nadia Polikarpova, Ilya Sergey: [Structuring the Synthesis of Heap-Manipulating Programs](https://cseweb.ucsd.edu/~npolikarpova/publications/suslik.pdf). POPL’19
 
@@ -84,8 +76,6 @@ Nadia Polikarpova, Ilya Sergey: [Structuring the Synthesis of Heap-Manipulating 
 - What does SuSLik use as behavioral constraints? Structural constraint? Search strategy?
 - Consider Frame rules in Fig. 1. This rule in general would not be sound if our programming language had mutable variables and assignment statements (such as `x := 1`). Why not? Give an example of a specification where it would be incorrect to apply the Frame rule in such an extended language.
 - Sec 5.1 introduces the *invertible rule* optimization. Why is the Frame rule not invertible?
-
-[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSdaOiDNNXvfnxz1rOwBjBVLwe6vJsU58rt7YOgWqk9NJfnkAw/viewform?usp=sf_link)
 
 ### Week 9: Regae
 
@@ -97,8 +87,6 @@ Tianyi Zhang, London Lowmanstone, Xinyu Wang, Elena L. Glassman:
 - Does the _semantic augmentation_ technique help enhance behavioral or structural constraints (or something else)? What about _data augmentation_?
 - Line 10 in Algorithm 1 prunes a partial regex when it is infeasible, but the paper does not focus on how infeasibility is determined. Can you come up with a condition when a partial regex can be soundly rejected? Use the regex `concat(<num>,e2)` as an example.
 - In the user study, they randomize the order in which the two tool variants are presented to a participant (i.e. control then treatment or treatment then control). Why is this important?
-
-[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLScRPWqTEaIpf8_HFkbRjTE11SxvXQECMgVTjgZ9MPDDUGyXjw/viewform?usp=sf_link)
 
 ### Week 10: TBD
 
