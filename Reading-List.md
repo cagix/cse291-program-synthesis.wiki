@@ -112,100 +112,7 @@ Xinyun Chen, Chang Liu, Dawn Song:
 None
 
 [Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSfoVn0NhNkpwXCTTW6WGT1owDUBap9SeMi7jg8vMNq_bJFa4w/viewform?usp=sf_link)
-
-### Week 9: Nope
-
-Qinheping Hu, Jason Breck, John Cyphert, Loris D’Antoni, Thomas Reps; [Proving Unrealizability for Syntax-Guided Synthesis](https://link.springer.com/chapter/10.1007/978-3-030-25540-4_18) CAV'19
-
-**Questions:**
-- What does Nope use as behavioral constraints? Structural constraint? Search strategy?
-- Can you give an example of an unrealizable problem over the theory of bit vectors?
-- Why is unrealizability harder than synthesis?
-
-[Submit review here](https://forms.gle/fRu4NdzkHuZi6H1d7)
 -->
-
-<!--
-Week 9: Graphics Programs
-Kevin Ellis, Daniel Ritchie, Armando Solar-Lezama, Josh Tenenbaum: 
-[Learning to Infer Graphics Programs from Hand-Drawn Images](http://papers.nips.cc/paper/7845-learning-to-infer-graphics-programs-from-hand-drawn-images.pdf). NeurIPS'18
-
-**Questions:**
-- What does this paper's approach use as behavioral constraints? Structural constraint? Search strategy?
-- Compare their way of guiding search by probabilities with the one used in Euphony.
--->
-
-
-<!-- 
-GIM
-Hila Peleg, Sharon Shoham, Eran Yahav:
-[Programming not only by example](https://arxiv.org/pdf/1710.01291.pdf). ICSE'18
-
-**Questions:**
-- What does GIM use as behavioral constraints? Structural constraint? Search strategy?
-- How can the results in Fig. 3 be used to explain the results in Fig. 4?
-- Give an example of two programs that cannot be separated by examples, where one would be a considerably better synthesis result than the other.
--->
-<!--
-### Week 3: FlashFill
-Gulwani: [Automating string processing in spreadsheets using input-output examples](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/12/popl11-synthesis.pdf). POPL'11
-
-**Questions:**
-* What does FlashFill use as behavioral constraints? Structural constraints? Search strategy?
-* Write a program in the FlashFill string expression language that extracts conference years; the program should satisfy the following examples:
-    "287 papers submitted to POPL 2018" -> "2018",
-    "FM 2012 took place in Oslo" -> "2012"
-* Section 3.1 explains why FlashFill restricts its regular expression language. Which lines of the algorithm in Fig. 7 in particular would not be feasible without this restriction?
-* Discuss how FlashFill's condition abduction mechanism is different from the one used by EUSolver.
-
-### Week 4: Brahma
-Jha, Gulwani, Seshia, Tiwari: [Oracle-guided component-based program synthesis](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/12/icse10_synthesis.pdf). ICSE’10
-
-* What does Brahma use as behavioral constraints / user interaction mode? Structural constraints? Search strategy?
-* Is it possible to specify Brahma's structural constraints in the SyGuS format (as a grammar)? Is yes, show a small example. If no, explain why.
-* Consider the following modification of Brahma's synthesis problem: you are given `N` components, but your program is only allowed to use any `K` of them (`K <= N`). How would you modify the SMT encoding in section 4.1 to enforce this restriction?
-
-
-
-### Week 6: VS3
-Srivastava, Gulwani, Foster: [From program verification to program synthesis](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/12/popl10_synthesis.pdf). POPL'10
-
-**Questions:**
-* What does VS3 use as behavioral constraints? Structural constraint? Search strategy?
-* Consider the synthesis condition for the Bresenhams line drawing algorithm shown in Fig 1. If we removed the well-formedness constraint from the synthesis condition, what would be a trivial solution (not corresponding to any real program) that would satisfy this modified constraint?
-* Give a loop invariant and a ranking function (termination metric) that are sufficient to prove that the [following program](https://rise4fun.com/Dafny/HmX3) terminates and satisfies its postcondition. The program is written in Dafny syntax; you can use Dafny to verify your solution by pressing the "play" button.
-
-### Week 7: Leon
-Kneuss, Kuraj, Kuncak, Suter: [Synthesis modulo recursive functions](http://lara.epfl.ch/~kuncak/papers/KneussETAL13SynthesisModuloRecursiveFunctions.pdf). OOPSLA’13
-
-**Questions:**
-* What does Leon use as behavioral constraints? Structural constraint? Search strategy?
-* Compare Leon's Symbolic Term Exploration (STE) rule to Sketch. How would you extend STE to generating arbitrary integer constants?
-* Compare Leon's Condition Abduction rule to the way conditionals are synthesized in EUSolver and FlashFill.
-
-
-### Week 9: Lens
-
-Phothilimthana, Thakur, Bodik, Dhurjati: [Scaling Up Superoptimization](https://people.eecs.berkeley.edu/~mangpo/www/papers/lens-asplos16.pdf). ASPLOS’16
-
-**Questions:**
-
-* What is the problem the paper is trying to solve? Why is it important? What are existing approaches to this problem?
-* What does Lens use as behavioral constraints? Structural constraints? Search strategy?
-* Discuss the three pruning technique of Lens (incremental observational equivalence, bidirectional search, reduced bit width) and compare them with other synthesizers
-
-### Week 10: SQLizer
-
-Yaghmazadeh, Wang, Dillig, Dillig: [SQLizer: Query Synthesis from Natural Language](https://www.cs.utexas.edu/~isil/sqlizer.pdf). OOPSLA'17
-
-**Questions:**
-
-* What is the problem the paper is trying to solve? What are existing approaches to this problem?
-* What does SQLizer use as behavioral constraints? Structural constraints? Search strategy?
-* Discuss the following three ideas behind SQLizer and relate them to other synthesizers we have seen: 1) sketch generation via semantic parsing 2) quantitative type inhabitation and 3) sketch refinement. 
-
--->
-
 
 ## Recommended Reading
 
@@ -258,20 +165,26 @@ Le, Gulwani: [FlashExtract: a framework for data extraction by examples](https:/
 
 Polozov, Gulwani: [FlashMeta: a framework for inductive program synthesis](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/12/oopsla15-pbe.pdf). OOPSLA’15
 
-Vijayakumar, Mohta, Polozov, Batra, Jain, Gulwani [Neural-Guided Deductive Search for Real-Time Program Synthesis from Examples](https://www.microsoft.com/en-us/research/uploads/prod/2018/01/main-ml2search.pdf). ICLR'18
-
 Wang, Dillig, Singh: [Program synthesis using abstraction refinement](https://dl.acm.org/citation.cfm?doid=3158151). POPL'18
+
+Koppel, Guo, de Vries, Solar-Lezama, Polikarpova: [Searching Entangled Program Spaces](https://dl.acm.org/doi/abs/10.1145/3547622). ICFP'22
+
+Willsey, Nandi, Wang, Flatt, Tatlock, Panchekha: [egg: Fast and Extensible Equality Saturation](https://dl.acm.org/doi/10.1145/3434304). POPL’21
+
+<!--
+Vijayakumar, Mohta, Polozov, Batra, Jain, Gulwani [Neural-Guided Deductive Search for Real-Time Program Synthesis from Examples](https://www.microsoft.com/en-us/research/uploads/prod/2018/01/main-ml2search.pdf). ICLR'18
 
 Gvero, Kuncak, Kuraj, Piskac: [Complete completion using types and weights](http://www.cs.yale.edu/homes/piskac/papers/2013GveroETALCompletion.pdf) PLDI'13
 
 Feng, Martins, Wang, Dillig, Reps: [Component-based synthesis for complex APIs](https://www.cs.utexas.edu/~isil/sypet-popl17.pdf). POPL'17
+-->
+
+### Week 5
 
 Schkufza, Sharma, Aiken: [Stochastic program optimization](https://cacm.acm.org/magazines/2016/2/197428-stochastic-program-optimization/fulltext). CACM’16
 
 Shi, Steinhardt, Liang: [FrAngel: Component-Based Synthesis with Control Structures](https://arxiv.org/abs/1811.05175). POPL'19
 
-
-### Week 5
 
 Nieuwenhuis, Oliveras, Tinelli: [Solving SAT and SAT Modulo Theories: From an abstract Davis--Putnam--Logemann--Loveland procedure to DPLL(T)](https://dl.acm.org/citation.cfm?id=1217859). JACM'06
 
