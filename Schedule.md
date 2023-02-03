@@ -14,9 +14,9 @@
 |Thu<br/> 1/26  | Euphony discussion. Framework demos. Suggested project ideas. | |
 |Tue<br/> 1/31  | Representation-based search: Version-Space Algebra, Finite Tree Automata. <br/>[\[Slides\]](../blob/master/lectures/Lecture05.pdf) | |
 |Wed<br/> 2/1   | [BlinkFill](Reading-List#week-4-blinkfill) | | 
-|Thu<br/> 2/2   | BlinkFill discussion. Stochastic search, MCMC. <br/>[\[Slides\]](../blob/master/lectures/Lecture06.pdf)  | |
+|Thu<br/> 2/2   | BlinkFill discussion.  | |
 |Fri<br/> 2/3   | | Proposal |
-|Tue<br/> 2/7   | Constraint Solving: SAT, SMT. <br/>[\[Slides\]](../blob/master/lectures/Lecture07.pdf) | |
+|Tue<br/> 2/7   | Stochastic search, MCMC. Constraint Solving: SAT, SMT. <br/>[\[Slides\]](../blob/master/lectures/Lecture06.pdf) <br/>[\[Slides\]](../blob/master/lectures/Lecture07.pdf) | |
 |Wed<br/> 2/8   | [Brahma](Reading-List#week-5-brahma) | | 
 |Thu<br/> 2/9   | Constraint-based search.<br/>[\[Slides\]](../blob/master/lectures/Lecture08.pdf) | |
 | |**Module II: Synthesizing Complex Programs** | |
