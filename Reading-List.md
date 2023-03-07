@@ -280,13 +280,15 @@ Verma, Murali, Singh, Kohli, Chaudhuri. [Programmatically Interpretable Reinforc
 
 ### Week 10
 
-TBD
+Jacob Devlin, Jonathan Uesato, Surya Bhupatiraju, Rishabh Singh, Abdel-rahman Mohamed, Pushmeet Kohli.
+[RobustFill: Neural Program Learning under Noisy I/O](https://arxiv.org/pdf/1703.07469.pdf)
 
-<!--
+Ashwin K. Vijayakumar, Dhruv Batra, Abhishek Mohta, Prateek Jain, Oleksandr Polozov, Sumit Gulwani.
+[Neural-Guided Deductive Search for Real-Time Program Synthesis from Examples](https://www.microsoft.com/en-us/research/uploads/prod/2018/01/main-ml2search.pdf)
+
 Mark Chen et al. [Evaluating Large Language Models Trained on Code](https://arxiv.org/abs/2107.03374)
 
 Jacob Austin, Augustus Odena, Maxwell Nye, Maarten Bosma, Henryk Michalewski, David Dohan, Ellen Jiang, Carrie Cai, Michael Terry, Quoc Le, Charles Sutton. [Program Synthesis with Large Language Models](https://arxiv.org/abs/2108.07732)
--->
 
 <!--
 
