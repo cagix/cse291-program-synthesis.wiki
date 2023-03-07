@@ -100,19 +100,29 @@ Tianyi Zhang, London Lowmanstone, Xinyu Wang, Elena L. Glassman:
 
 [Submit review here](https://docs.google.com/forms/d/e/1FAIpQLScRPWqTEaIpf8_HFkbRjTE11SxvXQECMgVTjgZ9MPDDUGyXjw/viewform?usp=sf_link)
 
-### Week 10: TBD
-
-<!--
 ### Week 10: Neural
 
 Xinyun Chen, Chang Liu, Dawn Song:
 [Execution-Guided Neural Program Synthesis](https://openreview.net/pdf?id=H1gfOiAqYm). ICLR'19
 
 **Questions:**
-None
 
-[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSfoVn0NhNkpwXCTTW6WGT1owDUBap9SeMi7jg8vMNq_bJFa4w/viewform?usp=sf_link)
--->
+- What does this paper use as behavioral constraints? Structural constraint? Search strategy?
+- What is the key difference between their search/decoding technique and the "DP-Beam" constraints optimization in RobustFill?
+- Can you think of optimizations that can be applied to the search decoding in this paper's setting?
+- How would the execution-guidance work in case of a tree-based search decoding?
+- The paper deals with loop generation by unrolling them and then applies the same reasoning as for conditionals. Does this guarantee that the technique can generate arbitrarily nested loops/if statements? Illustrate your reasoning on the following example:
+```
+while frontIsClear():
+  move()
+  if rightIsClear():
+    turnRight()
+    move()
+    putMarker()
+    turnLeft()
+```
+
+[Submit review here](https://docs.google.com/forms/d/e/1FAIpQLSdtZEq74LSfs0WbXmqns-vM4_UlzgECTUfxLJsu_ABELeZHfQ/viewform?usp=sf_link)
 
 ## Recommended Reading
 
