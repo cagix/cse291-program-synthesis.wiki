@@ -34,7 +34,7 @@
 |Wed<br/> 3/8   | [Regae](Reading-List#week-9-regae)  | | 
 |Thu<br/> 3/9   | User interaction in synthesis (cont.) | |
 |Tue<br/> 3/14  | Guest lecture by [Shraddha Berke](https://shraddhabarke.github.io/): Neural and Neuro-Symbolic synthesis.| |
-|Wed<br/> 3/15  | TBD | | 
+|Wed<br/> 3/15  | [Neural](Reading-List#week-10-neural) | | 
 |Thu<br/> 3/16  |  Neural and Neuro-Symbolic synthesis (cont.) | |
 |Tue<br/> 3/21<br/> 3-6pm |*Project Presentations*.| Presentation |
 |Fri<br/> 3/24 | | Report |
