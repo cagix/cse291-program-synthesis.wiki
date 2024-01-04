@@ -27,9 +27,53 @@ we explore different mitigations for these issues.
 
 ### Superoptimization of RISC-V Assembly Programs using Enumerative Search
 
-*CHRISTOPHER PRIEBE, MATTHEW PENG*
+*CHRISTOPHER PRIEBE and MATTHEW PENG*
 
+In this project, we plan to compare two superoptimizers for RISC-V assembly code,
+each one using one of the two aforementioned program generation techniques. For the
+enumerative approach, we will be using LENS as the search algorithm (Phothilimthana
+et al., 2016). For the stochastic approach, we will be using an incomplete stochastic
+search with Markov Chain Monte Carlo (Schkufza et al., 2013). We intend to
+reimplement both tools in Python and test them against a shared set of benchmarks.
 
+### Extending Probe with Pre-Learned Weights
+
+*RACHEL S. LIM and DARLENE JIANG*
+
+### Inductive Synthesis of Functional Programs
+
+*ALEXANDER YU and ARJUN SAMPATH*
+
+Recent work in program synthesis has demonstrated the ability to generate structurally recursive functional programs from non-
+recursive expressions. We present a similar approach to synthesizing functional programs from input-output examples. Synthesizing
+
+ML-like languages can be difficult due to its expressive nature, featuring algebraic data types and recursive functions. Our method
+addresses this challenge by using a combination of bottom-up enumeration and top-down propagation, first by generating candidate
+components for using input output example, pruning inconsistent programs, and later through with top-down propagation leveraging
+these candidates. We implement our approach in a tool called Mono and evaluate it on basic synthesis benchmarks.
+
+### FunPy: SnipPy with User Defined Functions
+
+*SANDHYA JAYARAMAN, VENKAT KRISHNAMOHAN, NICOLAS NEBEL*
+
+SnipPy is a Programming By Examples (PBE) small-step synthesizer that currently supports synthesis on a
+small subset of Python. It has been demonstrated in a study that SnipPy allowed users to solve harder problems
+faster, and that for certain types of queries, users preferred it to searching the web. However, SnipPy’s grammar
+is still quite restrictive. We implemented an extension to SnipPy called FunPy that adds user-defined functions
+to the synthesizer’s grammar. We observed code reuse through user-defined functions can expand SnipPy’s
+synthesis capabilities significantly. We evaluated FunPy on 4 custom benchmarks that highlight the ability of
+FunPy to use 1) recursive user-defined functions 2) user-defined functions that use library functions, and 3)
+compose various user-defined functions to solve synthesis tasks.
+
+### Blink+Fill: Extending BlinkFill with Token Concatenation
+
+*MINH VO, PRAVEEN RAMESH, ADITYA SHARMA*
+
+In this paper, we describe Blink+Fill, and extension to BlinkFill that allows for matching against concatenated
+base BlinkFill tokens. We describe the implementation of token concatenation, as well as a user interactivity
+extension for synthesizing outputs. We find that token concatenation can help with the expressiveness of
+BlinkFill, allowing for generation of outputs that base BlinkFill would fail. However, token concatenation
+support comes at a big runtime cost, and is not sufficient to replace certain base BlinkFill tokens such as αs.
 
 ## 2022
 
