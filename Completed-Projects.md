@@ -1,3 +1,36 @@
+## 2023
+
+The following course projects have been completed as a result of this class in Winter 2023.
+
+### GPU-Accelerated Bottom-up Synthesis of Boolean Circuits
+
+*JUSTIN DU, RANA LULLA, MELODY RUTH*
+
+We present Pebbles, a synthesizer for minimal-depth Boolean circuits which uses bottom-up enumeration
+with observational equivalence reduction, top-down constraint propagation, and counterexample guided
+inductive synthesis. On the SyGuS Cryptographic Circuit benchmarks, Pebbles is 10–10,000× faster than
+CVC4. Furthermore, Pebbles’ specialized thread-safe data structures enable parallel execution on a GPU,
+yielding an additional 38× speedup.
+
+### Bindings in e-graphs
+
+*EMMANUEL ANAYA-GONZALEZ, ADITYA GIRIDHARAN, COLE KURASHIGE*
+
+Applications of e-graphs to program synthesis have seen a rise in popularity in recent years. The efficient
+equality saturation workload that they enable has made then an ideal tool for program search and optimization.
+However, domains in which syntactic equivalence does not imply semantic equivalence - or vice-versa - face
+performance penalties caused by this discrepancy. A prototypical example is the untyped lambda calculus, in
+which the meaning of a variable name depends on the context in which it is used. Alpha-equivalence and the
+non-locality of the definition of Beta-reduction lead to a cumbersome implementation as purely syntactic
+rewrite rules, which in turn result in bigger e-graphs and more expensive equality saturation. In this project,
+we explore different mitigations for these issues.
+
+### Superoptimization of RISC-V Assembly Programs using Enumerative Search
+
+*CHRISTOPHER PRIEBE, MATTHEW PENG*
+
+
+
 ## 2022
 
 The following course projects have been completed as a result of this class in Winter 2022.
