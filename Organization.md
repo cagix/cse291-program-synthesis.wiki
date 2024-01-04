@@ -35,7 +35,7 @@ There will be four **milestones** throughout the quarter:
 * By the first milestone, form and register your team.
 * The second milestone is a *project proposal* where you explain what you plan to do and why you think it’s a good idea. This is a *one-page document* (PDF or GoogleDoc). The proposal should  include a *concrete example*, illustrating (a) what is the input to your synthesizer (b) what is the output of your synthesizer, and (c) how does the algorithm roughly work to get from this input to this output.
 * The third milestone is a short *presentation* describing your project; the exact length of the presentations will depend on the number of projects that are submitted. 
-* At the end of the quarter, you are expected to submit a *final report* describing your project. The report should be 3-8 pages in length in the PACM PL format (follow formatting requirements from this [call for papers](https://popl19.sigplan.org/track/POPL-2019-Research-Papers#POPL-2019-Call-for-Papers)). The report should read like a short paper, so it should make it clear what you did, why you did it, and what you learned from doing it.
+* At the end of the quarter, you are expected to submit a *final report* describing your project. The report should be 3-8 pages in length in the PACM PL format (follow formatting requirements from this [call for papers](https://popl24.sigplan.org/track/POPL-2024-popl-research-papers#POPL-2024-Call-for-Papers)). The report should read like a short paper, so it should make it clear what you did, why you did it, and what you learned from doing it.
 
 Overall, projects will be judged in terms of quality of execution, originality and scope.    
 
